@@ -65,7 +65,7 @@ stretch, and equals twice the (1.25 − μ) of the core spec. The two forms are 
 | # | Kind | Finding | Proposal for the module |
 |---|---|---|---|
 | TRV-1 | Error | **The outside diameter is taken as pipe size × 25.4 = 101.6 mm.** NPS 4 pipe is 114.3 mm (ASME B36.10M). Inside diameter, volume and heat are too small (volume 0.411 instead of 0.315 m³, heat 12.5 % low). In the example the area becomes 0.478 instead of 0.425 mm² and the end pressure 136.5 instead of 137.3 barg: no change in the decision. The error is larger for small pipe, where nominal and true size differ more | Take the outside diameter from the dimension table |
-| TRV-2 | Check | **χ looks high.** 1.45 × 10⁻⁶ 1/kPa is a bulk modulus of 690 MPa; for kerosene about 1300 MPa is commonly quoted (from general knowledge, no source opened: CONFIRM). With half the χ the end pressure is about 249 instead of 137 barg. So the sheet understates the pressure; the decision for a TRV gets stronger | Source is a required field; warn when the rise per kelvin is outside 5 to 15 bar |
+| TRV-2 | Check | **χ looks high.** 1.45 × 10⁻⁶ 1/kPa is a bulk modulus of 690 MPa; a public table gives 1300 MPa for kerosene at 20 °C (Neutrium, section 7), so about 0.77 × 10⁻⁶ 1/kPa. With that value the end pressure is about 243 instead of 137 barg. So the sheet understates the pressure; the decision for a TRV gets stronger | Source is a required field; warn when the rise per kelvin is outside 5 to 15 bar |
 | TRV-3 | Error | The conclusion C24 is typed: "requirement for TRV" stays even if the pressure does not rise. It also uses the rating at 50 °C, while the metal is at 63 °C | Compare end pressure with the rating at T₂ and with the design pressure |
 | TRV-4 | Check | The pressure rise is shown for 17 °C only. More telling: 7.7 bar per kelvin. From 7 barg the design pressure is reached after **0.4 °C** and the flange rating after 1.6 °C | Show bar per kelvin and the kelvins to the design pressure |
 | TRV-5 | Check | The accumulated pressure of 1.1 × design is a vessel rule. For piping the limit comes from the piping code (the spec cites ASME B31.3 322.6.3 and 302.2.4) | Limit as an input with its code |
@@ -113,6 +113,7 @@ both reproduced; one small pipe (NPS ¾); one case with back pressure; one with 
 | T6, T9 | API 520 Part I, edition not given | Figure 15; 5.3, 5.8, 5.8.1.4, 5.11.2; Eq. (29) | sheet; [Chem Capital, relief valve sizing](https://chemcapital.co.uk/insights/relief-valve-sizing-api-520) (equation, 11.78, K_d 0.65, relieving pressure = set + overpressure) |
 | T10 | API 526 | Tables 1, 3 | sheet; Chem Capital (orifice D 71 mm²) |
 | α_l, E | ASME B31.3 | Tables C-2, C-6 | sheet |
+| TRV-2 (χ) | – | – | [Neutrium, bulk modulus of liquids](https://neutrium.net/properties/bulk-modulus-of-elasticity-of-liquids/) (kerosene 1300 MPa isothermal, 20 °C, 1 atm) |
 | TRV-1 | ASME B36.10M | dimension table | schedule table in the B31.3 sheet (NPS 4 = 114.3 mm) |
 
 ## 8. CONFIRM list for gate 1
