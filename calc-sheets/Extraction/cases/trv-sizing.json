@@ -1,0 +1,194 @@
+{
+ "workbook": "TRV Sizing - Ergane Base.xlsx",
+ "sheet": "Liquid Relief (API520, 5.8)",
+ "note": "Values read from the workbook; recalculated by ../check_steps.py. cell null = typed inside a formula or decided by us, see the steps document.",
+ "cases": [
+  {
+   "id": "example",
+   "inputs": {
+    "T1": {
+     "cell": "G10",
+     "value": 46,
+     "unit": "°C"
+    },
+    "T2": {
+     "cell": "G11",
+     "value": 63,
+     "unit": "°C"
+    },
+    "alpha_v": {
+     "cell": "G12",
+     "value": 0.0012,
+     "unit": "1/K"
+    },
+    "alpha_l": {
+     "cell": "G13",
+     "value": 1.21e-05,
+     "unit": "1/K"
+    },
+    "chi": {
+     "cell": "G14",
+     "value": 1.45e-06,
+     "unit": "1/kPa"
+    },
+    "E": {
+     "cell": "G16",
+     "value": 207000000,
+     "unit": "kPa"
+    },
+    "mu": {
+     "cell": "G17",
+     "value": 0.3,
+     "unit": "-"
+    },
+    "q_leak": {
+     "cell": "G18",
+     "value": 0,
+     "unit": "m³/s"
+    },
+    "t_leak": {
+     "cell": "G19",
+     "value": 0,
+     "unit": "s"
+    },
+    "nps_in": {
+     "cell": "G30",
+     "value": 4,
+     "unit": "in"
+    },
+    "L": {
+     "cell": "G31",
+     "value": 50,
+     "unit": "m"
+    },
+    "wall": {
+     "cell": "G32",
+     "value": 0.00602,
+     "unit": "m"
+    },
+    "p_op_max": {
+     "cell": "G35",
+     "value": 8,
+     "unit": "barg"
+    },
+    "p_back": {
+     "cell": "G43",
+     "value": 0,
+     "unit": "barg"
+    },
+    "I_solar": {
+     "cell": "G49",
+     "value": 0.946,
+     "unit": "kW/m²"
+    },
+    "rho": {
+     "cell": "G52",
+     "value": 810,
+     "unit": "kg/m³"
+    },
+    "c": {
+     "cell": "G53",
+     "value": 2120,
+     "unit": "J/(kg·K)"
+    },
+    "Kd": {
+     "cell": "G63",
+     "value": 0.65,
+     "unit": "-"
+    },
+    "Kw": {
+     "cell": "G64",
+     "value": 1,
+     "unit": "-"
+    },
+    "Kc": {
+     "cell": "G65",
+     "value": 1,
+     "unit": "-"
+    },
+    "Kv": {
+     "cell": "G66",
+     "value": 1,
+     "unit": "-"
+    }
+   },
+   "expected": {
+    "P1": {
+     "cell": "G9",
+     "value": 700,
+     "unit": "kPag"
+    },
+    "d": {
+     "cell": "G33",
+     "value": 0.08956,
+     "unit": "m"
+    },
+    "V": {
+     "cell": "G34",
+     "value": 0.314983682103134,
+     "unit": "m³"
+    },
+    "P2_barg": {
+     "cell": "G20",
+     "value": 137.298406203009,
+     "unit": "barg"
+    },
+    "p_op_margin": {
+     "cell": "G36",
+     "value": 9,
+     "unit": "barg"
+    },
+    "p_design": {
+     "cell": "G37",
+     "value": 10,
+     "unit": "barg"
+    },
+    "p_accum": {
+     "cell": "G38",
+     "value": 11,
+     "unit": "barg"
+    },
+    "p_set": {
+     "cell": "G39",
+     "value": 10,
+     "unit": "barg"
+    },
+    "p_relieving": {
+     "cell": "G41",
+     "value": 11,
+     "unit": "barg"
+    },
+    "blowdown": {
+     "cell": "G42",
+     "value": 0.799999999999999,
+     "unit": "bar"
+    },
+    "phi": {
+     "cell": "G51",
+     "value": 15097.4889835034,
+     "unit": "W"
+    },
+    "q_m3s": {
+     "cell": "G54",
+     "value": 1.37153987970331e-05,
+     "unit": "m³/s"
+    },
+    "Q_lpm": {
+     "cell": "G62",
+     "value": 0.822923927821988,
+     "unit": "L/min"
+    },
+    "A_mm2": {
+     "cell": "G70",
+     "value": 0.424457423528962,
+     "unit": "mm²"
+    },
+    "A_in2": {
+     "cell": "G71",
+     "value": 0.000657910279842161,
+     "unit": "in²"
+    }
+   }
+  }
+ ]
+}
