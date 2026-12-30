@@ -99,8 +99,8 @@ Numbered TV-1 and on. "Safety" means the sheet can show too small a vent.
 
 | # | Kind | Finding | Proposal for the module |
 |---|---|---|---|
-| TV-1 | **Safety** | **The vacuum side is not shown to be enough.** The two free-vent capacities for in-breathing (1880 and 2060 Nm³/h, G157, G158) are at 20 mbar and the third (1500, G159) at 8.5 mbar pressure drop. The design vacuum is only 2.5 mbar. Scaled with the root of the pressure (our estimate, not a flow curve) one 6" vent passes about 665, 728 and 813 Nm³/h, against 1466 needed. With "1 + 1 spare" (H160) one vent must do it alone | Compare capacity at the **allowed** vacuum and pressure, never at the catalogue point; refuse a capacity without its pressure |
-| TV-2 | **Safety** | **The emergency vent is smaller than required.** Needed 18 814 Nm³/h, selected 18 000 × 1 (G166, G167): 4.3 % short. The sheet has no comparison of needed and installed capacity, for any vent. Also the pressure at which 18 000 holds is not stated | A check line: installed ÷ required ≥ 1, at the stated pressure. Whether normal vents may count towards the emergency flow is a CONFIRM |
+| TV-1 | **Safety** | **The vacuum side is not shown to be enough** (checked twice, see 4.1). The free-vent capacities for in-breathing (1880 and 2060 Nm³/h, G157, G158) are given at 20 mbar and the third (1500, G159) at 8.5 mbar pressure drop. The design vacuum is 2.5 mbar (Tanks Info J8), and its cell G16 is used by no formula | Compare capacity at the **allowed** vacuum and pressure, never at the catalogue point; refuse a capacity without its pressure |
+| TV-2 | Check | **No comparison of needed and installed capacity, for any vent.** The emergency vent alone (18 000, G166) is 4.3 % below the need (18 814.24, G150 and G165). Probably covered: the 1998 edition gives full credit for the normal vents during a fire (4.3.3.2.4), and those add far more than the missing 814 Nm³/h. The sheet does not say so, nor at which pressure 18 000 holds (4.3.3.2.4 to be found in the 7th edition: CONFIRM) | A check line: (emergency + normal vents) ÷ required ≥ 1, all at the same stated pressure |
 | TV-3 | **Safety** | The hexane branch (F4) gives 19 910 for any design pressure. Public sources limit the table to low design pressure and give a formula of the area above it (Eq. 16: 208.2 × F × area^0.82). For this area that is 31 732 | Use the pressure limit in this branch too |
 | TV-4 | Error | The area limit is 260 in G140 and G146 but 260.5 in G144 | One named limit |
 | TV-5 | Error | The two legs of the curb angle are swapped: the horizontal projection (G100) uses the vertical leg, and the shell deduction b (G97) the horizontal leg. No effect for equal legs, wrong for unequal ones | Name the legs once |
@@ -115,8 +115,31 @@ Numbered TV-1 and on. "Safety" means the sheet can show too small a vent.
 Effect of the known review note on t_c (shell plate at the joint taken equal to the roof plate): with 8 mm instead of 6 mm,
 shell width 151.8 mm, shell area 414.3 mm², A_d 3534 mm². The answer stays "not frangible".
 
-**TV-1 and TV-2 need a look outside Ergane:** the example comes from a real earlier project. If the same vents were bought,
-their certified flow curves should be checked at 2.5 mbar vacuum and at the emergency opening pressure.
+### 4.1 TV-1 checked a second time
+
+- **Units.** "Tanks Info" I8 = 20 and J8 = 2.5, both headed mbar. G15 and G16 multiply by 0.1: 2 kPa and 0.25 kPa, right.
+  0.25 kPa is 2.5 mbar or about 1 inch of water, the usual design vacuum of an API 650 tank (CONFIRM: API 650 5.2.1).
+  "Gauge" is not written; the vacuum is entered as a positive number. No sign error, because G16 is not used at all.
+- **Compared with what.** Need: G126 = 1465.66 Nm³/h, repeated in G156. Beside it stand G157 to G159. No cell compares them;
+  there is no pass or fail. Only the sentence C163 says that the size suits.
+- **Physical limit, independent of any catalogue.** A 6 in pipe (154.06 mm inside) with no loss at all lets in at most
+  about 1285 Nm³/h of air (15 °C) at 2.5 mbar. That is below 1466. So **one** 6 in vent cannot do it, whatever the make.
+  At 20 mbar the same limit is about 3600, so 1880 and 2060 are believable as 20 mbar values, and not as 2.5 mbar values.
+
+| Vent (6 in) | Estimate at 2.5 mbar, one | two together | Vacuum that two would need for 1466 Nm³/h |
+|---|---|---|---|
+| 1880 at 20 mbar | 665 | 1329 | 3.0 mbar |
+| 2060 at 20 mbar | 728 | 1457 | 2.5 mbar |
+| 1500 at 8.5 mbar | 813 | 1627 | 2.0 mbar |
+
+  One vent alone would need 8 to 12 mbar. Estimates by the root of the pressure, not flow curves.
+- **Another reading.** "1 + 1 spare" (H160): open vents are both always open, so two may count. Then the result is about right
+  or up to 9 % short, not a factor of two. With the Annex A need (1138.88) two vents of any make are enough, one is not.
+- **Result.** Certain: the sheet does not prove the vacuum side, and one 6 in vent is not enough at these inputs. Open:
+  whether the real tank has this vacuum rating, flow and vent, and whether both vents are always open.
+
+What to look up in the project documents: design vacuum on the tank data sheet; number, size and make of the vents bought,
+and whether one can be shut or blinded; the maker's flow curve at 2.5 mbar; the largest pump-out rate.
 
 ## 5. Differences to the public spec (`docs/engineering/specs/tank-venting-api2000.md` in the core)
 
@@ -148,6 +171,7 @@ case where the vent is too small and must be reported.
 | N2 to N8 | API 2000, 7th ed. (R2020) | 3.3.2.2.1, 3.3.2.2.2, 3.3.2.3.2, 3.3.2.3.3, 3.3.2.4; Eq. 1, 5, 7, 9, 11; Tables 1, 2 | sheet; [aceinteca](https://www.aceinteca.com); [open-source API 2000 code, pull request 14](https://github.com/Syncyclic-lab/API-2000/pull/14) |
 | N9, N10 | API 2000 Annex A | Tables A.1, A.3 | sheet; same pull request |
 | F1 to F4 | API 2000 | 3.3.3.3, 3.3.3.3.2, 3.3.3.3.4; Eq. 14, 16; Tables 3, 5, 7, 9 | sheet; same pull request; a Cheresources forum thread (Eq. 14, constant 906.6) |
+| TV-1, TV-2 | API 2000, 1998 edition | 4.3.3.2.4 (credit for normal vents), 4.5.1.2 (vacuum not above the design vacuum), 4.6.1.6 (capacity given with its pressure) | [copy published by law.resource.org](https://law.resource.org/pub/us/cfr/ibr/002/api.2000.1998.pdf). Old edition: clause numbers differ in the 7th |
 | R1 to R7 | API 650, 13th ed. (2020) in the sheet | 5.10.2.6 a, a.1 to a.5; Annex F, Figure F-2 | sheet; [API's own errata to the 12th ed., July 2013](https://www.api.org/~/media/files/publications/addenda-and-errata/650%20e12%20errata.pdf) |
 
 ## 8. CONFIRM list for gate 1

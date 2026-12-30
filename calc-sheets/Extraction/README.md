@@ -17,12 +17,12 @@ Added by the Engineering team in ENG-T-014 (31.12.2026, draft, no licensed stand
 - `check_steps.py`: recalculates every case from the inputs and compares it with the workbook. Run
   `python check_steps.py`; the last line must read ALL AGREE. Needs openpyxl, only reads the workbooks.
 
-**Agreement with the sheet does not mean the sheet is right.** Read the findings first; the most important are:
+**Agreement with the sheet does not mean the sheet is right.** Read the findings first; all are ranked in `findings-ranked.md`. The most important are:
 
 | Finding | In short |
 |---|---|
 | Tank Vent TV-1 | vacuum vents compared at 20 mbar, the tank allows 2.5 mbar |
-| Tank Vent TV-2 | emergency vent 18 000 against 18 814 Nm³/h needed, and no check line |
+| EN 13480 EN-9 | ASTM names beside stronger EN steels: wall too thin if ASTM pipe is bought |
 | EN 13480 EN-1 | five welded stainless grades carry another grade's values |
 | EN 13480 EN-4, B31.3 B-1 | wrong cells and exchanged columns in the pipe schedule tables |
 | TRV TRV-1 | NPS 4 taken as 101.6 mm outside diameter |
