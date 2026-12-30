@@ -94,7 +94,7 @@ the levels cross (high-high below the low level), which must be refused.
 |---|---|---|---|
 | L5 to L7 | API 2350 | Fig. A-4 (sheet, edition not given) | sheet |
 | TAL-1, TAL-2, TAL-3 | API 2350, 5th ed. | Table 2 of the guide; clause of the standard not known | [Emerson, Complete Guide to API 2350](https://www.emerson.com/documents/automation/guide-complete-guide-to-api-2350-rosemount-en-81138.pdf), pages 14, 15, 17 and checklist XXV, XXVI |
-| TAL-4 | API RP 2003, 6th ed., 1998 | 4.5.2 b, c, g | [copy published as law, 49 CFR reference](https://law.resource.org/pub/us/cfr/ibr/002/api.2003.1998.pdf). A newer edition exists: CONFIRM |
+| TAL-4 | API RP 2003, 1998 edition | 4.5.2 b, c, g | [copy published by law.resource.org as part of US federal rules](https://law.resource.org/pub/us/cfr/ibr/002/api.2003.1998.pdf). A newer edition exists: CONFIRM |
 
 ## 8. CONFIRM list for gate 1
 
