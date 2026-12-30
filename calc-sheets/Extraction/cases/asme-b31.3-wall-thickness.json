@@ -1,0 +1,2472 @@
+{
+ "workbook": "ASME B31.3 Wall Thickness - Ergane Base.xlsx",
+ "sheet": "Wall Thickness Calc",
+ "note": "Values read from the workbook; recalculated by ../check_steps.py. cell null = typed inside a formula or decided by us, see the steps document.",
+ "cases": [
+  {
+   "id": "row 8: A312-TP316L, NPS 1/2, 40S",
+   "inputs": {
+    "p_bar": {
+     "cell": "H8",
+     "value": 14,
+     "unit": "bar"
+    },
+    "D": {
+     "cell": "K8",
+     "value": 21.34,
+     "unit": "mm"
+    },
+    "t_sel": {
+     "cell": "M8",
+     "value": 2.77,
+     "unit": "mm"
+    },
+    "S": {
+     "cell": "O8",
+     "value": 115000,
+     "unit": "kPa"
+    },
+    "E": {
+     "cell": "P8",
+     "value": 1,
+     "unit": "-"
+    },
+    "W": {
+     "cell": "Q8",
+     "value": 1,
+     "unit": "-"
+    },
+    "Y": {
+     "cell": "R8",
+     "value": 0.4,
+     "unit": "-"
+    },
+    "c": {
+     "cell": "S8",
+     "value": 0,
+     "unit": "mm"
+    }
+   },
+   "expected": {
+    "d": {
+     "cell": "N8",
+     "value": 15.8,
+     "unit": "mm"
+    },
+    "t_3a": {
+     "cell": "T8",
+     "value": 0.12926618206992,
+     "unit": "mm"
+    },
+    "t_3b": {
+     "cell": "U8",
+     "value": 0.0968815697266994,
+     "unit": "mm"
+    },
+    "t_m": {
+     "cell": "V8",
+     "value": 0.12926618206992,
+     "unit": "mm"
+    },
+    "T_req": {
+     "cell": "W8",
+     "value": 0.14773277950848,
+     "unit": "mm"
+    },
+    "ok": {
+     "cell": "X8",
+     "value": "Yes",
+     "unit": "-"
+    }
+   }
+  },
+  {
+   "id": "row 9: A312-TP316L, NPS 3/4, 40S",
+   "inputs": {
+    "p_bar": {
+     "cell": "H9",
+     "value": 14,
+     "unit": "bar"
+    },
+    "D": {
+     "cell": "K9",
+     "value": 26.67,
+     "unit": "mm"
+    },
+    "t_sel": {
+     "cell": "M9",
+     "value": 2.87,
+     "unit": "mm"
+    },
+    "S": {
+     "cell": "O9",
+     "value": 115000,
+     "unit": "kPa"
+    },
+    "E": {
+     "cell": "P9",
+     "value": 1,
+     "unit": "-"
+    },
+    "W": {
+     "cell": "Q9",
+     "value": 1,
+     "unit": "-"
+    },
+    "Y": {
+     "cell": "R9",
+     "value": 0.4,
+     "unit": "-"
+    },
+    "c": {
+     "cell": "S9",
+     "value": 0,
+     "unit": "mm"
+    }
+   },
+   "expected": {
+    "d": {
+     "cell": "N9",
+     "value": 20.93,
+     "unit": "mm"
+    },
+    "t_3a": {
+     "cell": "T9",
+     "value": 0.161552440290758,
+     "unit": "mm"
+    },
+    "t_3b": {
+     "cell": "U9",
+     "value": 0.12833742116328,
+     "unit": "mm"
+    },
+    "t_m": {
+     "cell": "V9",
+     "value": 0.161552440290758,
+     "unit": "mm"
+    },
+    "T_req": {
+     "cell": "W9",
+     "value": 0.184631360332295,
+     "unit": "mm"
+    },
+    "ok": {
+     "cell": "X9",
+     "value": "Yes",
+     "unit": "-"
+    }
+   }
+  },
+  {
+   "id": "row 10: A312-TP316L, NPS 1, 40S",
+   "inputs": {
+    "p_bar": {
+     "cell": "H10",
+     "value": 14,
+     "unit": "bar"
+    },
+    "D": {
+     "cell": "K10",
+     "value": 33.4,
+     "unit": "mm"
+    },
+    "t_sel": {
+     "cell": "M10",
+     "value": 3.38,
+     "unit": "mm"
+    },
+    "S": {
+     "cell": "O10",
+     "value": 115000,
+     "unit": "kPa"
+    },
+    "E": {
+     "cell": "P10",
+     "value": 1,
+     "unit": "-"
+    },
+    "W": {
+     "cell": "Q10",
+     "value": 1,
+     "unit": "-"
+    },
+    "Y": {
+     "cell": "R10",
+     "value": 0.4,
+     "unit": "-"
+    },
+    "c": {
+     "cell": "S10",
+     "value": 0,
+     "unit": "mm"
+    }
+   },
+   "expected": {
+    "d": {
+     "cell": "N10",
+     "value": 26.64,
+     "unit": "mm"
+    },
+    "t_3a": {
+     "cell": "T10",
+     "value": 0.202319141571478,
+     "unit": "mm"
+    },
+    "t_3b": {
+     "cell": "U10",
+     "value": 0.163349684653118,
+     "unit": "mm"
+    },
+    "t_m": {
+     "cell": "V10",
+     "value": 0.202319141571478,
+     "unit": "mm"
+    },
+    "T_req": {
+     "cell": "W10",
+     "value": 0.231221876081689,
+     "unit": "mm"
+    },
+    "ok": {
+     "cell": "X10",
+     "value": "Yes",
+     "unit": "-"
+    }
+   }
+  },
+  {
+   "id": "row 11: A312-TP316L, NPS 1 1/2, 40S",
+   "inputs": {
+    "p_bar": {
+     "cell": "H11",
+     "value": 14,
+     "unit": "bar"
+    },
+    "D": {
+     "cell": "K11",
+     "value": 48.26,
+     "unit": "mm"
+    },
+    "t_sel": {
+     "cell": "M11",
+     "value": 3.68,
+     "unit": "mm"
+    },
+    "S": {
+     "cell": "O11",
+     "value": 115000,
+     "unit": "kPa"
+    },
+    "E": {
+     "cell": "P11",
+     "value": 1,
+     "unit": "-"
+    },
+    "W": {
+     "cell": "Q11",
+     "value": 1,
+     "unit": "-"
+    },
+    "Y": {
+     "cell": "R11",
+     "value": 0.4,
+     "unit": "-"
+    },
+    "c": {
+     "cell": "S11",
+     "value": 0,
+     "unit": "mm"
+    }
+   },
+   "expected": {
+    "d": {
+     "cell": "N11",
+     "value": 40.9,
+     "unit": "mm"
+    },
+    "t_3a": {
+     "cell": "T11",
+     "value": 0.2923329871928,
+     "unit": "mm"
+    },
+    "t_3b": {
+     "cell": "U11",
+     "value": 0.250788367203924,
+     "unit": "mm"
+    },
+    "t_m": {
+     "cell": "V11",
+     "value": 0.2923329871928,
+     "unit": "mm"
+    },
+    "T_req": {
+     "cell": "W11",
+     "value": 0.334094842506057,
+     "unit": "mm"
+    },
+    "ok": {
+     "cell": "X11",
+     "value": "Yes",
+     "unit": "-"
+    }
+   }
+  },
+  {
+   "id": "row 12: A312-TP316L, NPS 2, 40S",
+   "inputs": {
+    "p_bar": {
+     "cell": "H12",
+     "value": 14,
+     "unit": "bar"
+    },
+    "D": {
+     "cell": "K12",
+     "value": 60.33,
+     "unit": "mm"
+    },
+    "t_sel": {
+     "cell": "M12",
+     "value": 3.91,
+     "unit": "mm"
+    },
+    "S": {
+     "cell": "O12",
+     "value": 115000,
+     "unit": "kPa"
+    },
+    "E": {
+     "cell": "P12",
+     "value": 1,
+     "unit": "-"
+    },
+    "W": {
+     "cell": "Q12",
+     "value": 1,
+     "unit": "-"
+    },
+    "Y": {
+     "cell": "R12",
+     "value": 0.4,
+     "unit": "-"
+    },
+    "c": {
+     "cell": "S12",
+     "value": 0,
+     "unit": "mm"
+    }
+   },
+   "expected": {
+    "d": {
+     "cell": "N12",
+     "value": 52.51,
+     "unit": "mm"
+    },
+    "t_3a": {
+     "cell": "T12",
+     "value": 0.365446521287643,
+     "unit": "mm"
+    },
+    "t_3b": {
+     "cell": "U12",
+     "value": 0.32197792571829,
+     "unit": "mm"
+    },
+    "t_m": {
+     "cell": "V12",
+     "value": 0.365446521287643,
+     "unit": "mm"
+    },
+    "T_req": {
+     "cell": "W12",
+     "value": 0.417653167185877,
+     "unit": "mm"
+    },
+    "ok": {
+     "cell": "X12",
+     "value": "Yes",
+     "unit": "-"
+    }
+   }
+  },
+  {
+   "id": "row 13: A312-TP316L, NPS 2 1/2, 10S",
+   "inputs": {
+    "p_bar": {
+     "cell": "H13",
+     "value": 14,
+     "unit": "bar"
+    },
+    "D": {
+     "cell": "K13",
+     "value": 73.03,
+     "unit": "mm"
+    },
+    "t_sel": {
+     "cell": "M13",
+     "value": 3.05,
+     "unit": "mm"
+    },
+    "S": {
+     "cell": "O13",
+     "value": 115000,
+     "unit": "kPa"
+    },
+    "E": {
+     "cell": "P13",
+     "value": 1,
+     "unit": "-"
+    },
+    "W": {
+     "cell": "Q13",
+     "value": 1,
+     "unit": "-"
+    },
+    "Y": {
+     "cell": "R13",
+     "value": 0.4,
+     "unit": "-"
+    },
+    "c": {
+     "cell": "S13",
+     "value": 0,
+     "unit": "mm"
+    }
+   },
+   "expected": {
+    "d": {
+     "cell": "N13",
+     "value": 66.93,
+     "unit": "mm"
+    },
+    "t_3a": {
+     "cell": "T13",
+     "value": 0.442376254759432,
+     "unit": "mm"
+    },
+    "t_3b": {
+     "cell": "U13",
+     "value": 0.410397687456202,
+     "unit": "mm"
+    },
+    "t_m": {
+     "cell": "V13",
+     "value": 0.442376254759432,
+     "unit": "mm"
+    },
+    "T_req": {
+     "cell": "W13",
+     "value": 0.505572862582208,
+     "unit": "mm"
+    },
+    "ok": {
+     "cell": "X13",
+     "value": "Yes",
+     "unit": "-"
+    }
+   }
+  },
+  {
+   "id": "row 14: A312-TP316L, NPS 3, 10S",
+   "inputs": {
+    "p_bar": {
+     "cell": "H14",
+     "value": 14,
+     "unit": "bar"
+    },
+    "D": {
+     "cell": "K14",
+     "value": 88.9,
+     "unit": "mm"
+    },
+    "t_sel": {
+     "cell": "M14",
+     "value": 3.05,
+     "unit": "mm"
+    },
+    "S": {
+     "cell": "O14",
+     "value": 115000,
+     "unit": "kPa"
+    },
+    "E": {
+     "cell": "P14",
+     "value": 1,
+     "unit": "-"
+    },
+    "W": {
+     "cell": "Q14",
+     "value": 1,
+     "unit": "-"
+    },
+    "Y": {
+     "cell": "R14",
+     "value": 0.4,
+     "unit": "-"
+    },
+    "c": {
+     "cell": "S14",
+     "value": 0,
+     "unit": "mm"
+    }
+   },
+   "expected": {
+    "d": {
+     "cell": "N14",
+     "value": 82.8,
+     "unit": "mm"
+    },
+    "t_3a": {
+     "cell": "T14",
+     "value": 0.538508134302527,
+     "unit": "mm"
+    },
+    "t_3b": {
+     "cell": "U14",
+     "value": 0.50770847932726,
+     "unit": "mm"
+    },
+    "t_m": {
+     "cell": "V14",
+     "value": 0.538508134302527,
+     "unit": "mm"
+    },
+    "T_req": {
+     "cell": "W14",
+     "value": 0.615437867774316,
+     "unit": "mm"
+    },
+    "ok": {
+     "cell": "X14",
+     "value": "Yes",
+     "unit": "-"
+    }
+   }
+  },
+  {
+   "id": "row 15: A106 Gr.B, NPS 4, STD",
+   "inputs": {
+    "p_bar": {
+     "cell": "H15",
+     "value": 18,
+     "unit": "bar"
+    },
+    "D": {
+     "cell": "K15",
+     "value": 114.3,
+     "unit": "mm"
+    },
+    "t_sel": {
+     "cell": "M15",
+     "value": 6.02,
+     "unit": "mm"
+    },
+    "S": {
+     "cell": "O15",
+     "value": 138000,
+     "unit": "kPa"
+    },
+    "E": {
+     "cell": "P15",
+     "value": 1,
+     "unit": "-"
+    },
+    "W": {
+     "cell": "Q15",
+     "value": 1,
+     "unit": "-"
+    },
+    "Y": {
+     "cell": "R15",
+     "value": 0.4,
+     "unit": "-"
+    },
+    "c": {
+     "cell": "S15",
+     "value": 3,
+     "unit": "mm"
+    }
+   },
+   "expected": {
+    "d": {
+     "cell": "N15",
+     "value": 102.26,
+     "unit": "mm"
+    },
+    "t_3a": {
+     "cell": "T15",
+     "value": 0.741565743944637,
+     "unit": "mm"
+    },
+    "t_3b": {
+     "cell": "U15",
+     "value": 0.711612620508326,
+     "unit": "mm"
+    },
+    "t_m": {
+     "cell": "V15",
+     "value": 3.74156574394464,
+     "unit": "mm"
+    },
+    "T_req": {
+     "cell": "W15",
+     "value": 4.27607513593673,
+     "unit": "mm"
+    },
+    "ok": {
+     "cell": "X15",
+     "value": "Yes",
+     "unit": "-"
+    }
+   }
+  },
+  {
+   "id": "row 16: A106 Gr.B, NPS 6, STD",
+   "inputs": {
+    "p_bar": {
+     "cell": "H16",
+     "value": 18,
+     "unit": "bar"
+    },
+    "D": {
+     "cell": "K16",
+     "value": 168.28,
+     "unit": "mm"
+    },
+    "t_sel": {
+     "cell": "M16",
+     "value": 7.11,
+     "unit": "mm"
+    },
+    "S": {
+     "cell": "O16",
+     "value": 138000,
+     "unit": "kPa"
+    },
+    "E": {
+     "cell": "P16",
+     "value": 1,
+     "unit": "-"
+    },
+    "W": {
+     "cell": "Q16",
+     "value": 1,
+     "unit": "-"
+    },
+    "Y": {
+     "cell": "R16",
+     "value": 0.4,
+     "unit": "-"
+    },
+    "c": {
+     "cell": "S16",
+     "value": 3,
+     "unit": "mm"
+    }
+   },
+   "expected": {
+    "d": {
+     "cell": "N16",
+     "value": 154.06,
+     "unit": "mm"
+    },
+    "t_3a": {
+     "cell": "T16",
+     "value": 1.09178200692042,
+     "unit": "mm"
+    },
+    "t_3b": {
+     "cell": "U16",
+     "value": 1.05210341805434,
+     "unit": "mm"
+    },
+    "t_m": {
+     "cell": "V16",
+     "value": 4.09178200692042,
+     "unit": "mm"
+    },
+    "T_req": {
+     "cell": "W16",
+     "value": 4.67632229362333,
+     "unit": "mm"
+    },
+    "ok": {
+     "cell": "X16",
+     "value": "Yes",
+     "unit": "-"
+    }
+   }
+  },
+  {
+   "id": "row 17: A106 Gr.B, NPS 8, STD",
+   "inputs": {
+    "p_bar": {
+     "cell": "H17",
+     "value": 18,
+     "unit": "bar"
+    },
+    "D": {
+     "cell": "K17",
+     "value": 219.08,
+     "unit": "mm"
+    },
+    "t_sel": {
+     "cell": "M17",
+     "value": 8.18,
+     "unit": "mm"
+    },
+    "S": {
+     "cell": "O17",
+     "value": 138000,
+     "unit": "kPa"
+    },
+    "E": {
+     "cell": "P17",
+     "value": 1,
+     "unit": "-"
+    },
+    "W": {
+     "cell": "Q17",
+     "value": 1,
+     "unit": "-"
+    },
+    "Y": {
+     "cell": "R17",
+     "value": 0.4,
+     "unit": "-"
+    },
+    "c": {
+     "cell": "S17",
+     "value": 3,
+     "unit": "mm"
+    }
+   },
+   "expected": {
+    "d": {
+     "cell": "N17",
+     "value": 202.72,
+     "unit": "mm"
+    },
+    "t_3a": {
+     "cell": "T17",
+     "value": 1.42136678200692,
+     "unit": "mm"
+    },
+    "t_3b": {
+     "cell": "U17",
+     "value": 1.37195442594216,
+     "unit": "mm"
+    },
+    "t_m": {
+     "cell": "V17",
+     "value": 4.42136678200692,
+     "unit": "mm"
+    },
+    "T_req": {
+     "cell": "W17",
+     "value": 5.05299060800791,
+     "unit": "mm"
+    },
+    "ok": {
+     "cell": "X17",
+     "value": "Yes",
+     "unit": "-"
+    }
+   }
+  },
+  {
+   "id": "row 18: A106 Gr.B, NPS 10, STD",
+   "inputs": {
+    "p_bar": {
+     "cell": "H18",
+     "value": 18,
+     "unit": "bar"
+    },
+    "D": {
+     "cell": "K18",
+     "value": 273.05,
+     "unit": "mm"
+    },
+    "t_sel": {
+     "cell": "M18",
+     "value": 9.27,
+     "unit": "mm"
+    },
+    "S": {
+     "cell": "O18",
+     "value": 138000,
+     "unit": "kPa"
+    },
+    "E": {
+     "cell": "P18",
+     "value": 1,
+     "unit": "-"
+    },
+    "W": {
+     "cell": "Q18",
+     "value": 1,
+     "unit": "-"
+    },
+    "Y": {
+     "cell": "R18",
+     "value": 0.4,
+     "unit": "-"
+    },
+    "c": {
+     "cell": "S18",
+     "value": 3,
+     "unit": "mm"
+    }
+   },
+   "expected": {
+    "d": {
+     "cell": "N18",
+     "value": 254.51,
+     "unit": "mm"
+    },
+    "t_3a": {
+     "cell": "T18",
+     "value": 1.77151816608997,
+     "unit": "mm"
+    },
+    "t_3b": {
+     "cell": "U18",
+     "value": 1.71237949167397,
+     "unit": "mm"
+    },
+    "t_m": {
+     "cell": "V18",
+     "value": 4.77151816608997,
+     "unit": "mm"
+    },
+    "T_req": {
+     "cell": "W18",
+     "value": 5.45316361838853,
+     "unit": "mm"
+    },
+    "ok": {
+     "cell": "X18",
+     "value": "Yes",
+     "unit": "-"
+    }
+   }
+  },
+  {
+   "id": "row 19: A106 Gr.B, NPS 12, STD",
+   "inputs": {
+    "p_bar": {
+     "cell": "H19",
+     "value": 18,
+     "unit": "bar"
+    },
+    "D": {
+     "cell": "K19",
+     "value": 323.85,
+     "unit": "mm"
+    },
+    "t_sel": {
+     "cell": "M19",
+     "value": 9.53,
+     "unit": "mm"
+    },
+    "S": {
+     "cell": "O19",
+     "value": 138000,
+     "unit": "kPa"
+    },
+    "E": {
+     "cell": "P19",
+     "value": 1,
+     "unit": "-"
+    },
+    "W": {
+     "cell": "Q19",
+     "value": 1,
+     "unit": "-"
+    },
+    "Y": {
+     "cell": "R19",
+     "value": 0.4,
+     "unit": "-"
+    },
+    "c": {
+     "cell": "S19",
+     "value": 3,
+     "unit": "mm"
+    }
+   },
+   "expected": {
+    "d": {
+     "cell": "N19",
+     "value": 304.79,
+     "unit": "mm"
+    },
+    "t_3a": {
+     "cell": "T19",
+     "value": 2.10110294117647,
+     "unit": "mm"
+    },
+    "t_3b": {
+     "cell": "U19",
+     "value": 2.04287905346188,
+     "unit": "mm"
+    },
+    "t_m": {
+     "cell": "V19",
+     "value": 5.10110294117647,
+     "unit": "mm"
+    },
+    "T_req": {
+     "cell": "W19",
+     "value": 5.82983193277311,
+     "unit": "mm"
+    },
+    "ok": {
+     "cell": "X19",
+     "value": "Yes",
+     "unit": "-"
+    }
+   }
+  },
+  {
+   "id": "row 20: A106 Gr.B, NPS 1/2, 80",
+   "inputs": {
+    "p_bar": {
+     "cell": "H20",
+     "value": 18,
+     "unit": "bar"
+    },
+    "D": {
+     "cell": "K20",
+     "value": 21.34,
+     "unit": "mm"
+    },
+    "t_sel": {
+     "cell": "M20",
+     "value": 3.73,
+     "unit": "mm"
+    },
+    "S": {
+     "cell": "O20",
+     "value": 138000,
+     "unit": "kPa"
+    },
+    "E": {
+     "cell": "P20",
+     "value": 1,
+     "unit": "-"
+    },
+    "W": {
+     "cell": "Q20",
+     "value": 1,
+     "unit": "-"
+    },
+    "Y": {
+     "cell": null,
+     "value": null,
+     "unit": "-",
+     "note": "calculated in the sheet, R20"
+    },
+    "c": {
+     "cell": "S20",
+     "value": 1.5,
+     "unit": "mm"
+    }
+   },
+   "expected": {
+    "d": {
+     "cell": "N20",
+     "value": 13.88,
+     "unit": "mm"
+    },
+    "t_3a": {
+     "cell": "T20",
+     "value": 0.138376766154974,
+     "unit": "mm"
+    },
+    "t_3b": {
+     "cell": "U20",
+     "value": 0.11089457725707,
+     "unit": "mm"
+    },
+    "t_m": {
+     "cell": "V20",
+     "value": 1.63837676615497,
+     "unit": "mm"
+    },
+    "T_req": {
+     "cell": "W20",
+     "value": 1.8724305898914,
+     "unit": "mm"
+    },
+    "ok": {
+     "cell": "X20",
+     "value": "Yes",
+     "unit": "-"
+    }
+   }
+  },
+  {
+   "id": "row 21: A106 Gr.B, NPS 3/4, 80",
+   "inputs": {
+    "p_bar": {
+     "cell": "H21",
+     "value": 18,
+     "unit": "bar"
+    },
+    "D": {
+     "cell": "K21",
+     "value": 26.67,
+     "unit": "mm"
+    },
+    "t_sel": {
+     "cell": "M21",
+     "value": 3.91,
+     "unit": "mm"
+    },
+    "S": {
+     "cell": "O21",
+     "value": 138000,
+     "unit": "kPa"
+    },
+    "E": {
+     "cell": "P21",
+     "value": 1,
+     "unit": "-"
+    },
+    "W": {
+     "cell": "Q21",
+     "value": 1,
+     "unit": "-"
+    },
+    "Y": {
+     "cell": "R21",
+     "value": 0.4,
+     "unit": "-"
+    },
+    "c": {
+     "cell": "S21",
+     "value": 1.5,
+     "unit": "mm"
+    }
+   },
+   "expected": {
+    "d": {
+     "cell": "N21",
+     "value": 18.85,
+     "unit": "mm"
+    },
+    "t_3a": {
+     "cell": "T21",
+     "value": 0.173032006920415,
+     "unit": "mm"
+    },
+    "t_3b": {
+     "cell": "U21",
+     "value": 0.143624014022787,
+     "unit": "mm"
+    },
+    "t_m": {
+     "cell": "V21",
+     "value": 1.67303200692042,
+     "unit": "mm"
+    },
+    "T_req": {
+     "cell": "W21",
+     "value": 1.91203657933762,
+     "unit": "mm"
+    },
+    "ok": {
+     "cell": "X21",
+     "value": "Yes",
+     "unit": "-"
+    }
+   }
+  },
+  {
+   "id": "row 22: A106 Gr.B, NPS 1, 80",
+   "inputs": {
+    "p_bar": {
+     "cell": "H22",
+     "value": 18,
+     "unit": "bar"
+    },
+    "D": {
+     "cell": "K22",
+     "value": 33.4,
+     "unit": "mm"
+    },
+    "t_sel": {
+     "cell": "M22",
+     "value": 4.55,
+     "unit": "mm"
+    },
+    "S": {
+     "cell": "O22",
+     "value": 138000,
+     "unit": "kPa"
+    },
+    "E": {
+     "cell": "P22",
+     "value": 1,
+     "unit": "-"
+    },
+    "W": {
+     "cell": "Q22",
+     "value": 1,
+     "unit": "-"
+    },
+    "Y": {
+     "cell": "R22",
+     "value": 0.4,
+     "unit": "-"
+    },
+    "c": {
+     "cell": "S22",
+     "value": 1.5,
+     "unit": "mm"
+    }
+   },
+   "expected": {
+    "d": {
+     "cell": "N22",
+     "value": 24.3,
+     "unit": "mm"
+    },
+    "t_3a": {
+     "cell": "T22",
+     "value": 0.216695501730104,
+     "unit": "mm"
+    },
+    "t_3b": {
+     "cell": "U22",
+     "value": 0.179447852760736,
+     "unit": "mm"
+    },
+    "t_m": {
+     "cell": "V22",
+     "value": 1.7166955017301,
+     "unit": "mm"
+    },
+    "T_req": {
+     "cell": "W22",
+     "value": 1.96193771626298,
+     "unit": "mm"
+    },
+    "ok": {
+     "cell": "X22",
+     "value": "Yes",
+     "unit": "-"
+    }
+   }
+  },
+  {
+   "id": "row 23: A106 Gr.B, NPS 1 1/2, 80",
+   "inputs": {
+    "p_bar": {
+     "cell": "H23",
+     "value": 18,
+     "unit": "bar"
+    },
+    "D": {
+     "cell": "K23",
+     "value": 48.26,
+     "unit": "mm"
+    },
+    "t_sel": {
+     "cell": "M23",
+     "value": 5.08,
+     "unit": "mm"
+    },
+    "S": {
+     "cell": "O23",
+     "value": 138000,
+     "unit": "kPa"
+    },
+    "E": {
+     "cell": "P23",
+     "value": 1,
+     "unit": "-"
+    },
+    "W": {
+     "cell": "Q23",
+     "value": 1,
+     "unit": "-"
+    },
+    "Y": {
+     "cell": "R23",
+     "value": 0.4,
+     "unit": "-"
+    },
+    "c": {
+     "cell": "S23",
+     "value": 1.5,
+     "unit": "mm"
+    }
+   },
+   "expected": {
+    "d": {
+     "cell": "N23",
+     "value": 38.1,
+     "unit": "mm"
+    },
+    "t_3a": {
+     "cell": "T23",
+     "value": 0.31310553633218,
+     "unit": "mm"
+    },
+    "t_3b": {
+     "cell": "U23",
+     "value": 0.270157756354075,
+     "unit": "mm"
+    },
+    "t_m": {
+     "cell": "V23",
+     "value": 1.81310553633218,
+     "unit": "mm"
+    },
+    "T_req": {
+     "cell": "W23",
+     "value": 2.07212061295106,
+     "unit": "mm"
+    },
+    "ok": {
+     "cell": "X23",
+     "value": "Yes",
+     "unit": "-"
+    }
+   }
+  },
+  {
+   "id": "row 24: A106 Gr.B, NPS 2, 80",
+   "inputs": {
+    "p_bar": {
+     "cell": "H24",
+     "value": 18,
+     "unit": "bar"
+    },
+    "D": {
+     "cell": "K24",
+     "value": 60.33,
+     "unit": "mm"
+    },
+    "t_sel": {
+     "cell": "M24",
+     "value": 5.54,
+     "unit": "mm"
+    },
+    "S": {
+     "cell": "O24",
+     "value": 138000,
+     "unit": "kPa"
+    },
+    "E": {
+     "cell": "P24",
+     "value": 1,
+     "unit": "-"
+    },
+    "W": {
+     "cell": "Q24",
+     "value": 1,
+     "unit": "-"
+    },
+    "Y": {
+     "cell": "R24",
+     "value": 0.4,
+     "unit": "-"
+    },
+    "c": {
+     "cell": "S24",
+     "value": 1.5,
+     "unit": "mm"
+    }
+   },
+   "expected": {
+    "d": {
+     "cell": "N24",
+     "value": 49.25,
+     "unit": "mm"
+    },
+    "t_3a": {
+     "cell": "T24",
+     "value": 0.391414359861592,
+     "unit": "mm"
+    },
+    "t_3b": {
+     "cell": "U24",
+     "value": 0.343448729184926,
+     "unit": "mm"
+    },
+    "t_m": {
+     "cell": "V24",
+     "value": 1.89141435986159,
+     "unit": "mm"
+    },
+    "T_req": {
+     "cell": "W24",
+     "value": 2.16161641127039,
+     "unit": "mm"
+    },
+    "ok": {
+     "cell": "X24",
+     "value": "Yes",
+     "unit": "-"
+    }
+   }
+  },
+  {
+   "id": "row 25: A106 Gr.B, NPS 2 1/2, STD",
+   "inputs": {
+    "p_bar": {
+     "cell": "H25",
+     "value": 18,
+     "unit": "bar"
+    },
+    "D": {
+     "cell": "K25",
+     "value": 73.03,
+     "unit": "mm"
+    },
+    "t_sel": {
+     "cell": "M25",
+     "value": 5.16,
+     "unit": "mm"
+    },
+    "S": {
+     "cell": "O25",
+     "value": 138000,
+     "unit": "kPa"
+    },
+    "E": {
+     "cell": "P25",
+     "value": 1,
+     "unit": "-"
+    },
+    "W": {
+     "cell": "Q25",
+     "value": 1,
+     "unit": "-"
+    },
+    "Y": {
+     "cell": "R25",
+     "value": 0.4,
+     "unit": "-"
+    },
+    "c": {
+     "cell": "S25",
+     "value": 1.5,
+     "unit": "mm"
+    }
+   },
+   "expected": {
+    "d": {
+     "cell": "N25",
+     "value": 62.71,
+     "unit": "mm"
+    },
+    "t_3a": {
+     "cell": "T25",
+     "value": 0.473810553633218,
+     "unit": "mm"
+    },
+    "t_3b": {
+     "cell": "U25",
+     "value": 0.43192375109553,
+     "unit": "mm"
+    },
+    "t_m": {
+     "cell": "V25",
+     "value": 1.97381055363322,
+     "unit": "mm"
+    },
+    "T_req": {
+     "cell": "W25",
+     "value": 2.25578348986654,
+     "unit": "mm"
+    },
+    "ok": {
+     "cell": "X25",
+     "value": "Yes",
+     "unit": "-"
+    }
+   }
+  },
+  {
+   "id": "row 26: A106 Gr.B, NPS 3, STD",
+   "inputs": {
+    "p_bar": {
+     "cell": "H26",
+     "value": 18,
+     "unit": "bar"
+    },
+    "D": {
+     "cell": "K26",
+     "value": 88.9,
+     "unit": "mm"
+    },
+    "t_sel": {
+     "cell": "M26",
+     "value": 5.49,
+     "unit": "mm"
+    },
+    "S": {
+     "cell": "O26",
+     "value": 138000,
+     "unit": "kPa"
+    },
+    "E": {
+     "cell": "P26",
+     "value": 1,
+     "unit": "-"
+    },
+    "W": {
+     "cell": "Q26",
+     "value": 1,
+     "unit": "-"
+    },
+    "Y": {
+     "cell": "R26",
+     "value": 0.4,
+     "unit": "-"
+    },
+    "c": {
+     "cell": "S26",
+     "value": 1.5,
+     "unit": "mm"
+    }
+   },
+   "expected": {
+    "d": {
+     "cell": "N26",
+     "value": 77.92,
+     "unit": "mm"
+    },
+    "t_3a": {
+     "cell": "T26",
+     "value": 0.576773356401384,
+     "unit": "mm"
+    },
+    "t_3b": {
+     "cell": "U26",
+     "value": 0.531901840490798,
+     "unit": "mm"
+    },
+    "t_m": {
+     "cell": "V26",
+     "value": 2.07677335640138,
+     "unit": "mm"
+    },
+    "T_req": {
+     "cell": "W26",
+     "value": 2.37345526445872,
+     "unit": "mm"
+    },
+    "ok": {
+     "cell": "X26",
+     "value": "Yes",
+     "unit": "-"
+    }
+   }
+  },
+  {
+   "id": "row 27: A106 Gr.B, NPS 4, STD",
+   "inputs": {
+    "p_bar": {
+     "cell": "H27",
+     "value": 18,
+     "unit": "bar"
+    },
+    "D": {
+     "cell": "K27",
+     "value": 114.3,
+     "unit": "mm"
+    },
+    "t_sel": {
+     "cell": "M27",
+     "value": 6.02,
+     "unit": "mm"
+    },
+    "S": {
+     "cell": "O27",
+     "value": 138000,
+     "unit": "kPa"
+    },
+    "E": {
+     "cell": "P27",
+     "value": 1,
+     "unit": "-"
+    },
+    "W": {
+     "cell": "Q27",
+     "value": 1,
+     "unit": "-"
+    },
+    "Y": {
+     "cell": "R27",
+     "value": 0.4,
+     "unit": "-"
+    },
+    "c": {
+     "cell": "S27",
+     "value": 1.5,
+     "unit": "mm"
+    }
+   },
+   "expected": {
+    "d": {
+     "cell": "N27",
+     "value": 102.26,
+     "unit": "mm"
+    },
+    "t_3a": {
+     "cell": "T27",
+     "value": 0.741565743944637,
+     "unit": "mm"
+    },
+    "t_3b": {
+     "cell": "U27",
+     "value": 0.691893076248904,
+     "unit": "mm"
+    },
+    "t_m": {
+     "cell": "V27",
+     "value": 2.24156574394464,
+     "unit": "mm"
+    },
+    "T_req": {
+     "cell": "W27",
+     "value": 2.56178942165101,
+     "unit": "mm"
+    },
+    "ok": {
+     "cell": "X27",
+     "value": "Yes",
+     "unit": "-"
+    }
+   }
+  },
+  {
+   "id": "row 28: A106 Gr.B, NPS 6, STD",
+   "inputs": {
+    "p_bar": {
+     "cell": "H28",
+     "value": 18,
+     "unit": "bar"
+    },
+    "D": {
+     "cell": "K28",
+     "value": 168.28,
+     "unit": "mm"
+    },
+    "t_sel": {
+     "cell": "M28",
+     "value": 7.11,
+     "unit": "mm"
+    },
+    "S": {
+     "cell": "O28",
+     "value": 138000,
+     "unit": "kPa"
+    },
+    "E": {
+     "cell": "P28",
+     "value": 1,
+     "unit": "-"
+    },
+    "W": {
+     "cell": "Q28",
+     "value": 1,
+     "unit": "-"
+    },
+    "Y": {
+     "cell": "R28",
+     "value": 0.4,
+     "unit": "-"
+    },
+    "c": {
+     "cell": "S28",
+     "value": 1.5,
+     "unit": "mm"
+    }
+   },
+   "expected": {
+    "d": {
+     "cell": "N28",
+     "value": 154.06,
+     "unit": "mm"
+    },
+    "t_3a": {
+     "cell": "T28",
+     "value": 1.09178200692042,
+     "unit": "mm"
+    },
+    "t_3b": {
+     "cell": "U28",
+     "value": 1.03238387379492,
+     "unit": "mm"
+    },
+    "t_m": {
+     "cell": "V28",
+     "value": 2.59178200692042,
+     "unit": "mm"
+    },
+    "T_req": {
+     "cell": "W28",
+     "value": 2.96203657933762,
+     "unit": "mm"
+    },
+    "ok": {
+     "cell": "X28",
+     "value": "Yes",
+     "unit": "-"
+    }
+   }
+  },
+  {
+   "id": "row 29: A106 Gr.B, NPS 8, STD",
+   "inputs": {
+    "p_bar": {
+     "cell": "H29",
+     "value": 18,
+     "unit": "bar"
+    },
+    "D": {
+     "cell": "K29",
+     "value": 219.08,
+     "unit": "mm"
+    },
+    "t_sel": {
+     "cell": "M29",
+     "value": 8.18,
+     "unit": "mm"
+    },
+    "S": {
+     "cell": "O29",
+     "value": 138000,
+     "unit": "kPa"
+    },
+    "E": {
+     "cell": "P29",
+     "value": 1,
+     "unit": "-"
+    },
+    "W": {
+     "cell": "Q29",
+     "value": 1,
+     "unit": "-"
+    },
+    "Y": {
+     "cell": "R29",
+     "value": 0.4,
+     "unit": "-"
+    },
+    "c": {
+     "cell": "S29",
+     "value": 1.5,
+     "unit": "mm"
+    }
+   },
+   "expected": {
+    "d": {
+     "cell": "N29",
+     "value": 202.72,
+     "unit": "mm"
+    },
+    "t_3a": {
+     "cell": "T29",
+     "value": 1.42136678200692,
+     "unit": "mm"
+    },
+    "t_3b": {
+     "cell": "U29",
+     "value": 1.35223488168273,
+     "unit": "mm"
+    },
+    "t_m": {
+     "cell": "V29",
+     "value": 2.92136678200692,
+     "unit": "mm"
+    },
+    "T_req": {
+     "cell": "W29",
+     "value": 3.3387048937222,
+     "unit": "mm"
+    },
+    "ok": {
+     "cell": "X29",
+     "value": "Yes",
+     "unit": "-"
+    }
+   }
+  },
+  {
+   "id": "row 30: A106 Gr.B, NPS 10, STD",
+   "inputs": {
+    "p_bar": {
+     "cell": "H30",
+     "value": 18,
+     "unit": "bar"
+    },
+    "D": {
+     "cell": "K30",
+     "value": 273.05,
+     "unit": "mm"
+    },
+    "t_sel": {
+     "cell": "M30",
+     "value": 9.27,
+     "unit": "mm"
+    },
+    "S": {
+     "cell": "O30",
+     "value": 138000,
+     "unit": "kPa"
+    },
+    "E": {
+     "cell": "P30",
+     "value": 1,
+     "unit": "-"
+    },
+    "W": {
+     "cell": "Q30",
+     "value": 1,
+     "unit": "-"
+    },
+    "Y": {
+     "cell": "R30",
+     "value": 0.4,
+     "unit": "-"
+    },
+    "c": {
+     "cell": "S30",
+     "value": 1.5,
+     "unit": "mm"
+    }
+   },
+   "expected": {
+    "d": {
+     "cell": "N30",
+     "value": 254.51,
+     "unit": "mm"
+    },
+    "t_3a": {
+     "cell": "T30",
+     "value": 1.77151816608997,
+     "unit": "mm"
+    },
+    "t_3b": {
+     "cell": "U30",
+     "value": 1.69265994741455,
+     "unit": "mm"
+    },
+    "t_m": {
+     "cell": "V30",
+     "value": 3.27151816608997,
+     "unit": "mm"
+    },
+    "T_req": {
+     "cell": "W30",
+     "value": 3.73887790410282,
+     "unit": "mm"
+    },
+    "ok": {
+     "cell": "X30",
+     "value": "Yes",
+     "unit": "-"
+    }
+   }
+  },
+  {
+   "id": "row 31: A106 Gr.B, NPS 12, STD",
+   "inputs": {
+    "p_bar": {
+     "cell": "H31",
+     "value": 18,
+     "unit": "bar"
+    },
+    "D": {
+     "cell": "K31",
+     "value": 323.85,
+     "unit": "mm"
+    },
+    "t_sel": {
+     "cell": "M31",
+     "value": 9.53,
+     "unit": "mm"
+    },
+    "S": {
+     "cell": "O31",
+     "value": 138000,
+     "unit": "kPa"
+    },
+    "E": {
+     "cell": "P31",
+     "value": 1,
+     "unit": "-"
+    },
+    "W": {
+     "cell": "Q31",
+     "value": 1,
+     "unit": "-"
+    },
+    "Y": {
+     "cell": "R31",
+     "value": 0.4,
+     "unit": "-"
+    },
+    "c": {
+     "cell": "S31",
+     "value": 1.5,
+     "unit": "mm"
+    }
+   },
+   "expected": {
+    "d": {
+     "cell": "N31",
+     "value": 304.79,
+     "unit": "mm"
+    },
+    "t_3a": {
+     "cell": "T31",
+     "value": 2.10110294117647,
+     "unit": "mm"
+    },
+    "t_3b": {
+     "cell": "U31",
+     "value": 2.02315950920245,
+     "unit": "mm"
+    },
+    "t_m": {
+     "cell": "V31",
+     "value": 3.60110294117647,
+     "unit": "mm"
+    },
+    "T_req": {
+     "cell": "W31",
+     "value": 4.11554621848739,
+     "unit": "mm"
+    },
+    "ok": {
+     "cell": "X31",
+     "value": "Yes",
+     "unit": "-"
+    }
+   }
+  },
+  {
+   "id": "row 32: A312-TP316L, NPS 1/2, 40S",
+   "inputs": {
+    "p_bar": {
+     "cell": "H32",
+     "value": 14,
+     "unit": "bar"
+    },
+    "D": {
+     "cell": "K32",
+     "value": 21.34,
+     "unit": "mm"
+    },
+    "t_sel": {
+     "cell": "M32",
+     "value": 2.77,
+     "unit": "mm"
+    },
+    "S": {
+     "cell": "O32",
+     "value": 115000,
+     "unit": "kPa"
+    },
+    "E": {
+     "cell": "P32",
+     "value": 1,
+     "unit": "-"
+    },
+    "W": {
+     "cell": "Q32",
+     "value": 1,
+     "unit": "-"
+    },
+    "Y": {
+     "cell": "R32",
+     "value": 0.4,
+     "unit": "-"
+    },
+    "c": {
+     "cell": "S32",
+     "value": 0,
+     "unit": "mm"
+    }
+   },
+   "expected": {
+    "d": {
+     "cell": "N32",
+     "value": 15.8,
+     "unit": "mm"
+    },
+    "t_3a": {
+     "cell": "T32",
+     "value": 0.12926618206992,
+     "unit": "mm"
+    },
+    "t_3b": {
+     "cell": "U32",
+     "value": 0.0968815697266994,
+     "unit": "mm"
+    },
+    "t_m": {
+     "cell": "V32",
+     "value": 0.12926618206992,
+     "unit": "mm"
+    },
+    "T_req": {
+     "cell": "W32",
+     "value": 0.14773277950848,
+     "unit": "mm"
+    },
+    "ok": {
+     "cell": "X32",
+     "value": "Yes",
+     "unit": "-"
+    }
+   }
+  },
+  {
+   "id": "row 33: A312-TP316L, NPS 3/4, 40S",
+   "inputs": {
+    "p_bar": {
+     "cell": "H33",
+     "value": 14,
+     "unit": "bar"
+    },
+    "D": {
+     "cell": "K33",
+     "value": 26.67,
+     "unit": "mm"
+    },
+    "t_sel": {
+     "cell": "M33",
+     "value": 2.87,
+     "unit": "mm"
+    },
+    "S": {
+     "cell": "O33",
+     "value": 115000,
+     "unit": "kPa"
+    },
+    "E": {
+     "cell": "P33",
+     "value": 1,
+     "unit": "-"
+    },
+    "W": {
+     "cell": "Q33",
+     "value": 1,
+     "unit": "-"
+    },
+    "Y": {
+     "cell": "R33",
+     "value": 0.4,
+     "unit": "-"
+    },
+    "c": {
+     "cell": "S33",
+     "value": 0,
+     "unit": "mm"
+    }
+   },
+   "expected": {
+    "d": {
+     "cell": "N33",
+     "value": 20.93,
+     "unit": "mm"
+    },
+    "t_3a": {
+     "cell": "T33",
+     "value": 0.161552440290758,
+     "unit": "mm"
+    },
+    "t_3b": {
+     "cell": "U33",
+     "value": 0.12833742116328,
+     "unit": "mm"
+    },
+    "t_m": {
+     "cell": "V33",
+     "value": 0.161552440290758,
+     "unit": "mm"
+    },
+    "T_req": {
+     "cell": "W33",
+     "value": 0.184631360332295,
+     "unit": "mm"
+    },
+    "ok": {
+     "cell": "X33",
+     "value": "Yes",
+     "unit": "-"
+    }
+   }
+  },
+  {
+   "id": "row 34: A312-TP316L, NPS 1, 40S",
+   "inputs": {
+    "p_bar": {
+     "cell": "H34",
+     "value": 14,
+     "unit": "bar"
+    },
+    "D": {
+     "cell": "K34",
+     "value": 33.4,
+     "unit": "mm"
+    },
+    "t_sel": {
+     "cell": "M34",
+     "value": 3.38,
+     "unit": "mm"
+    },
+    "S": {
+     "cell": "O34",
+     "value": 115000,
+     "unit": "kPa"
+    },
+    "E": {
+     "cell": "P34",
+     "value": 1,
+     "unit": "-"
+    },
+    "W": {
+     "cell": "Q34",
+     "value": 1,
+     "unit": "-"
+    },
+    "Y": {
+     "cell": "R34",
+     "value": 0.4,
+     "unit": "-"
+    },
+    "c": {
+     "cell": "S34",
+     "value": 0,
+     "unit": "mm"
+    }
+   },
+   "expected": {
+    "d": {
+     "cell": "N34",
+     "value": 26.64,
+     "unit": "mm"
+    },
+    "t_3a": {
+     "cell": "T34",
+     "value": 0.202319141571478,
+     "unit": "mm"
+    },
+    "t_3b": {
+     "cell": "U34",
+     "value": 0.163349684653118,
+     "unit": "mm"
+    },
+    "t_m": {
+     "cell": "V34",
+     "value": 0.202319141571478,
+     "unit": "mm"
+    },
+    "T_req": {
+     "cell": "W34",
+     "value": 0.231221876081689,
+     "unit": "mm"
+    },
+    "ok": {
+     "cell": "X34",
+     "value": "Yes",
+     "unit": "-"
+    }
+   }
+  },
+  {
+   "id": "row 35: A312-TP316L, NPS 1 1/2, 40S",
+   "inputs": {
+    "p_bar": {
+     "cell": "H35",
+     "value": 14,
+     "unit": "bar"
+    },
+    "D": {
+     "cell": "K35",
+     "value": 48.26,
+     "unit": "mm"
+    },
+    "t_sel": {
+     "cell": "M35",
+     "value": 3.68,
+     "unit": "mm"
+    },
+    "S": {
+     "cell": "O35",
+     "value": 115000,
+     "unit": "kPa"
+    },
+    "E": {
+     "cell": "P35",
+     "value": 1,
+     "unit": "-"
+    },
+    "W": {
+     "cell": "Q35",
+     "value": 1,
+     "unit": "-"
+    },
+    "Y": {
+     "cell": "R35",
+     "value": 0.4,
+     "unit": "-"
+    },
+    "c": {
+     "cell": "S35",
+     "value": 0,
+     "unit": "mm"
+    }
+   },
+   "expected": {
+    "d": {
+     "cell": "N35",
+     "value": 40.9,
+     "unit": "mm"
+    },
+    "t_3a": {
+     "cell": "T35",
+     "value": 0.2923329871928,
+     "unit": "mm"
+    },
+    "t_3b": {
+     "cell": "U35",
+     "value": 0.250788367203924,
+     "unit": "mm"
+    },
+    "t_m": {
+     "cell": "V35",
+     "value": 0.2923329871928,
+     "unit": "mm"
+    },
+    "T_req": {
+     "cell": "W35",
+     "value": 0.334094842506057,
+     "unit": "mm"
+    },
+    "ok": {
+     "cell": "X35",
+     "value": "Yes",
+     "unit": "-"
+    }
+   }
+  },
+  {
+   "id": "row 36: A312-TP316L, NPS 2, 40S",
+   "inputs": {
+    "p_bar": {
+     "cell": "H36",
+     "value": 14,
+     "unit": "bar"
+    },
+    "D": {
+     "cell": "K36",
+     "value": 60.33,
+     "unit": "mm"
+    },
+    "t_sel": {
+     "cell": "M36",
+     "value": 3.91,
+     "unit": "mm"
+    },
+    "S": {
+     "cell": "O36",
+     "value": 115000,
+     "unit": "kPa"
+    },
+    "E": {
+     "cell": "P36",
+     "value": 1,
+     "unit": "-"
+    },
+    "W": {
+     "cell": "Q36",
+     "value": 1,
+     "unit": "-"
+    },
+    "Y": {
+     "cell": "R36",
+     "value": 0.4,
+     "unit": "-"
+    },
+    "c": {
+     "cell": "S36",
+     "value": 0,
+     "unit": "mm"
+    }
+   },
+   "expected": {
+    "d": {
+     "cell": "N36",
+     "value": 52.51,
+     "unit": "mm"
+    },
+    "t_3a": {
+     "cell": "T36",
+     "value": 0.365446521287643,
+     "unit": "mm"
+    },
+    "t_3b": {
+     "cell": "U36",
+     "value": 0.32197792571829,
+     "unit": "mm"
+    },
+    "t_m": {
+     "cell": "V36",
+     "value": 0.365446521287643,
+     "unit": "mm"
+    },
+    "T_req": {
+     "cell": "W36",
+     "value": 0.417653167185877,
+     "unit": "mm"
+    },
+    "ok": {
+     "cell": "X36",
+     "value": "Yes",
+     "unit": "-"
+    }
+   }
+  },
+  {
+   "id": "row 37: A312-TP316L, NPS 2 1/2, 10S",
+   "inputs": {
+    "p_bar": {
+     "cell": "H37",
+     "value": 14,
+     "unit": "bar"
+    },
+    "D": {
+     "cell": "K37",
+     "value": 73.03,
+     "unit": "mm"
+    },
+    "t_sel": {
+     "cell": "M37",
+     "value": 3.05,
+     "unit": "mm"
+    },
+    "S": {
+     "cell": "O37",
+     "value": 115000,
+     "unit": "kPa"
+    },
+    "E": {
+     "cell": "P37",
+     "value": 1,
+     "unit": "-"
+    },
+    "W": {
+     "cell": "Q37",
+     "value": 1,
+     "unit": "-"
+    },
+    "Y": {
+     "cell": "R37",
+     "value": 0.4,
+     "unit": "-"
+    },
+    "c": {
+     "cell": "S37",
+     "value": 0,
+     "unit": "mm"
+    }
+   },
+   "expected": {
+    "d": {
+     "cell": "N37",
+     "value": 66.93,
+     "unit": "mm"
+    },
+    "t_3a": {
+     "cell": "T37",
+     "value": 0.442376254759432,
+     "unit": "mm"
+    },
+    "t_3b": {
+     "cell": "U37",
+     "value": 0.410397687456202,
+     "unit": "mm"
+    },
+    "t_m": {
+     "cell": "V37",
+     "value": 0.442376254759432,
+     "unit": "mm"
+    },
+    "T_req": {
+     "cell": "W37",
+     "value": 0.505572862582208,
+     "unit": "mm"
+    },
+    "ok": {
+     "cell": "X37",
+     "value": "Yes",
+     "unit": "-"
+    }
+   }
+  },
+  {
+   "id": "row 38: A312-TP316L, NPS 3, 10S",
+   "inputs": {
+    "p_bar": {
+     "cell": "H38",
+     "value": 14,
+     "unit": "bar"
+    },
+    "D": {
+     "cell": "K38",
+     "value": 88.9,
+     "unit": "mm"
+    },
+    "t_sel": {
+     "cell": "M38",
+     "value": 3.05,
+     "unit": "mm"
+    },
+    "S": {
+     "cell": "O38",
+     "value": 115000,
+     "unit": "kPa"
+    },
+    "E": {
+     "cell": "P38",
+     "value": 1,
+     "unit": "-"
+    },
+    "W": {
+     "cell": "Q38",
+     "value": 1,
+     "unit": "-"
+    },
+    "Y": {
+     "cell": "R38",
+     "value": 0.4,
+     "unit": "-"
+    },
+    "c": {
+     "cell": "S38",
+     "value": 0,
+     "unit": "mm"
+    }
+   },
+   "expected": {
+    "d": {
+     "cell": "N38",
+     "value": 82.8,
+     "unit": "mm"
+    },
+    "t_3a": {
+     "cell": "T38",
+     "value": 0.538508134302527,
+     "unit": "mm"
+    },
+    "t_3b": {
+     "cell": "U38",
+     "value": 0.50770847932726,
+     "unit": "mm"
+    },
+    "t_m": {
+     "cell": "V38",
+     "value": 0.538508134302527,
+     "unit": "mm"
+    },
+    "T_req": {
+     "cell": "W38",
+     "value": 0.615437867774316,
+     "unit": "mm"
+    },
+    "ok": {
+     "cell": "X38",
+     "value": "Yes",
+     "unit": "-"
+    }
+   }
+  },
+  {
+   "id": "row 39: A312-TP316L, NPS 4, 10S",
+   "inputs": {
+    "p_bar": {
+     "cell": "H39",
+     "value": 14,
+     "unit": "bar"
+    },
+    "D": {
+     "cell": "K39",
+     "value": 114.3,
+     "unit": "mm"
+    },
+    "t_sel": {
+     "cell": "M39",
+     "value": 3.05,
+     "unit": "mm"
+    },
+    "S": {
+     "cell": "O39",
+     "value": 115000,
+     "unit": "kPa"
+    },
+    "E": {
+     "cell": "P39",
+     "value": 1,
+     "unit": "-"
+    },
+    "W": {
+     "cell": "Q39",
+     "value": 1,
+     "unit": "-"
+    },
+    "Y": {
+     "cell": "R39",
+     "value": 0.4,
+     "unit": "-"
+    },
+    "c": {
+     "cell": "S39",
+     "value": 0,
+     "unit": "mm"
+    }
+   },
+   "expected": {
+    "d": {
+     "cell": "N39",
+     "value": 108.2,
+     "unit": "mm"
+    },
+    "t_3a": {
+     "cell": "T39",
+     "value": 0.692367601246106,
+     "unit": "mm"
+    },
+    "t_3b": {
+     "cell": "U39",
+     "value": 0.663454800280308,
+     "unit": "mm"
+    },
+    "t_m": {
+     "cell": "V39",
+     "value": 0.692367601246106,
+     "unit": "mm"
+    },
+    "T_req": {
+     "cell": "W39",
+     "value": 0.791277258566978,
+     "unit": "mm"
+    },
+    "ok": {
+     "cell": "X39",
+     "value": "Yes",
+     "unit": "-"
+    }
+   }
+  }
+ ]
+}
