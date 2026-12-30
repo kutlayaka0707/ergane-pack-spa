@@ -1,0 +1,139 @@
+{
+ "workbook": "Tank Alarm Level - Ergane Base.xlsx",
+ "sheet": "Calculation",
+ "note": "Values read from the workbook; recalculated by ../check_steps.py. cell null = typed inside a formula or decided by us, see the steps document.",
+ "cases": [
+  {
+   "id": "example",
+   "inputs": {
+    "D": {
+     "cell": "D4",
+     "value": 10.4,
+     "unit": "m"
+    },
+    "H": {
+     "cell": "D5",
+     "value": 9.85,
+     "unit": "m"
+    },
+    "foam_offset": {
+     "cell": "D8",
+     "value": 660,
+     "unit": "mm"
+    },
+    "Q_in": {
+     "cell": "D9",
+     "value": 410,
+     "unit": "m³/h"
+    },
+    "Q_out": {
+     "cell": "D10",
+     "value": 140,
+     "unit": "m³/h"
+    },
+    "nozzle_el": {
+     "cell": null,
+     "value": 350,
+     "unit": "mm"
+    },
+    "nozzle_od": {
+     "cell": null,
+     "value": 219.08,
+     "unit": "mm"
+    },
+    "ll_margin": {
+     "cell": null,
+     "value": 50,
+     "unit": "mm"
+    }
+   },
+   "expected": {
+    "V_rated": {
+     "cell": "D12",
+     "value": 836.74435372772,
+     "unit": "m³"
+    },
+    "V_per_mm": {
+     "cell": "D13",
+     "value": 0.084948665353068,
+     "unit": "m³/mm"
+    },
+    "fill_mm_min": {
+     "cell": "D16",
+     "value": 80.4407380025605,
+     "unit": "mm/min"
+    },
+    "empty_mm_min": {
+     "cell": "D17",
+     "value": 27.4675690740451,
+     "unit": "mm/min"
+    },
+    "overfill": {
+     "cell": "D18",
+     "value": 9190,
+     "unit": "mm"
+    },
+    "HHLA": {
+     "cell": "D19",
+     "value": 8787.7963099872,
+     "unit": "mm"
+    },
+    "HLA": {
+     "cell": "D20",
+     "value": 8385.5926199744,
+     "unit": "mm"
+    },
+    "OFL": {
+     "cell": "D21",
+     "value": 7983.38892996159,
+     "unit": "mm"
+    },
+    "LL": {
+     "cell": "D25",
+     "value": 646.877845370225,
+     "unit": "mm"
+    },
+    "LLL": {
+     "cell": "D26",
+     "value": 509.54,
+     "unit": "mm"
+    },
+    "V_overfill": {
+     "cell": "D28",
+     "value": 780.678234594695,
+     "unit": "m³"
+    },
+    "V_HHLA": {
+     "cell": "D29",
+     "value": 746.511567928028,
+     "unit": "m³"
+    },
+    "V_HLA": {
+     "cell": "D30",
+     "value": 712.344901261362,
+     "unit": "m³"
+    },
+    "V_OFL": {
+     "cell": "D31",
+     "value": 678.178234594695,
+     "unit": "m³"
+    },
+    "V_LL": {
+     "cell": "D32",
+     "value": 54.9514096106689,
+     "unit": "m³"
+    },
+    "V_LLL": {
+     "cell": "D33",
+     "value": 43.2847429440023,
+     "unit": "m³"
+    },
+    "V_net": {
+     "cell": "D34",
+     "value": 623.226824984026,
+     "unit": "m³"
+    }
+   }
+  }
+ ]
+}
