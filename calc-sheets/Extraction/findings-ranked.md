@@ -1,0 +1,50 @@
+# Findings of the five sheets, ranked
+
+Second reading of all findings, 31.12.2026. Done by the same team that wrote them; an independent reader is still needed at
+gate 3. Numbers refer to the "<sheet> - steps.md" documents; "note" is a review note already in the workbook.
+
+## A. Possibly unsafe: the sheet can give too small a vent, too thin a wall or too high a level
+
+| Rank | Finding | Why | Shows in the sheet's own example? |
+|---|---|---|---|
+| 1 | Tank Vent TV-1 | vent capacity taken at 20 or 8.5 mbar, tank allows 2.5 mbar vacuum | **Yes**, one 6 in vent is not enough; two are borderline |
+| 2 | EN 13480 EN-9 | ASTM names with the strength of stronger EN steels | **Yes, if** the pipe bought is ASTM: 3.60 mm needed, 3.2 chosen |
+| 3 | Tank Alarm note 7, TAL-1 | high-high alarm only 5 minutes below overfill | **Yes**, unless a tank-specific study supports 5 minutes (ENG-S-002) |
+| 4 | Tank Vent note 8 | hexane-like liquid and wetted area below 260.5 m²: required flow shows 0 | No, other tanks (ENG-S-002) |
+| 5 | Tank Vent TV-3 | hexane-like liquid above 7 kPa: value too low | No, other tanks |
+| 6 | Tank Vent note 10 | C factor too low for warm storage or volatile liquids | No, if storage is below 25 °C: not stated |
+| 7 | ASME B31.3 B-2 | allowable stress does not follow the temperature | No, right at 85 °C |
+| 8 | EN 13480 EN-4 | "Std" and "XS" columns show thicker walls than the real ones from DN 250 or 300 up | No, used by no wall calculation |
+| 9 | ASME B31.3 B-1 | NPS 18 Sch 10S and Sch 80 shown too thick | No, not used |
+| 10 | EN 13480 EN-6 | absolute tolerance of 0.4 mm missing below 3.2 mm | No, 3.2 mm stays right |
+| 11 | EN 13480 EN-8 | no creep limit near 400 °C | No |
+| 12 | Tank Alarm TAL-6, TAL-7 | flow may not be the largest possible; other overfill points not asked | Not known |
+| 13 | Tank Alarm TAL-4 | inlet velocity 6.1 m/s, first filling limit not mentioned | Only a warning, not an error of the levels |
+| 14 | ASME B31.3 B-3, B-4; note 8 | flange rating and thread depth not checked | Not known |
+| 15 | TRV TRV-3, TRV-5, TRV-7 | conclusion typed, piping limit and back pressure not asked | No: the orifice is 167 times the need |
+| 16 | Tank Vent TV-9 | insulation thickness counts even with insulation "No" | No |
+
+Moved down after the second reading: **TV-2** (emergency vent 4.3 % short). The normal vents very probably cover it; it is
+now a missing check, group B.
+
+**On hold with the sponsor (31.12.2026), both stay open, do not ask again:** rank 1 (which vents were bought, are both always
+open) and rank 2 (was ASTM A335 P22 pipe ordered). The sponsor will check them later.
+
+## B. Wrong or not shown, but on the safe side or without effect on the result
+
+TV-2, TV-4, TV-6, TV-8 · TRV-1 (area 12 % low, against a surplus of 167 times), TRV-2 (makes the need for a valve stronger),
+heat over the whole pipe surface, factor 1.3 · B-1 for the Sch 10 and Sch 160 cells (shown thinner than real), B31.3 note 6 ·
+EN-1 (wrong grade's data, not used today), EN-2 and EN-3 (visible error), EN-5, EN-7 · TV-5 (equal legs in the example; with
+unequal legs it can go either way).
+
+TV-7, TV-10, TV-11 and TRV-9 are questions to the standard or the source, not errors yet.
+
+## C. Form only
+
+TV-12 · TRV-4, TRV-6, TRV-8 · B-5, B-6, B-7 · EN-10 · TAL-2, TAL-3, TAL-5, TAL-8, TAL-9.
+
+## What this means for use
+
+None of the five sheets should be used for a new project before group A is settled for it. Until the modules exist, these
+checks by hand cover the first three ranks: vent capacity at the tank's own vacuum; strength values of the pipe standard
+really ordered; a written reason for the response time.

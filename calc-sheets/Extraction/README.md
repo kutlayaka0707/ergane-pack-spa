@@ -9,8 +9,23 @@ Prepared 28.11.2026 by the PM (ENG-T-014 groundwork, D203). Each folder holds:
   the review notes, generated straight from the workbook,
 - `references.md`: draft reference list (D202): standards named in the sheet and the references in its review notes.
 
-The Engineering team completes each folder in ENG-T-014: formulas described in words step by step, each step with its
-standard, edition and paragraph, the sheet's example as a verification case, and the differences to the public spec.
+Added by the Engineering team in ENG-T-014 (31.12.2026, draft, no licensed standard opened):
+
+- `<sheet> - steps.md`: inputs, every formula in words with its paragraph and confirmation mark, the example worked by hand,
+  new findings, differences to the public spec, numbers that must become inputs, references and the CONFIRM list,
+- `cases/<sheet>.json`: the sheet's example as a verification case for the module test (36 cases in all),
+- `check_steps.py`: recalculates every case from the inputs and compares it with the workbook. Run
+  `python check_steps.py`; the last line must read ALL AGREE. Needs openpyxl, only reads the workbooks.
+
+**Agreement with the sheet does not mean the sheet is right.** Read the findings first; all are ranked in `findings-ranked.md`. The most important are:
+
+| Finding | In short |
+|---|---|
+| Tank Vent TV-1 | vacuum vents compared at 20 mbar, the tank allows 2.5 mbar |
+| EN 13480 EN-9 | ASTM names beside stronger EN steels: wall too thin if ASTM pipe is bought |
+| EN 13480 EN-1 | five welded stainless grades carry another grade's values |
+| EN 13480 EN-4, B31.3 B-1 | wrong cells and exchanged columns in the pipe schedule tables |
+| TRV TRV-1 | NPS 4 taken as 101.6 mm outside diameter |
 
 | Sheet | Module ticket | Spec ticket | Embedded data tables (E3: company data, not code) | Open points |
 |---|---|---|---|---|

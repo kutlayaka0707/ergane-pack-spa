@@ -1,0 +1,104 @@
+{
+ "workbook": "EN 13480 Wall Thickness - Ergane Base.xlsx",
+ "sheet": "Wall Thickness Calculation",
+ "note": "Values read from the workbook; recalculated by ../check_steps.py. cell null = typed inside a formula or decided by us, see the steps document.",
+ "cases": [
+  {
+   "id": "11CrMo9-10, DN 100, 150 °C",
+   "inputs": {
+    "p_bar": {
+     "cell": "F7",
+     "value": 40,
+     "unit": "bar"
+    },
+    "A_l": {
+     "cell": "F10",
+     "value": 20,
+     "unit": "%"
+    },
+    "R_eH": {
+     "cell": "F12",
+     "value": 355,
+     "unit": "MPa"
+    },
+    "R_m": {
+     "cell": "F13",
+     "value": 540,
+     "unit": "MPa"
+    },
+    "Rp02_T": {
+     "cell": "F17",
+     "value": 312,
+     "unit": "MPa"
+    },
+    "Rp10_T": {
+     "cell": "F18",
+     "value": 0,
+     "unit": "MPa"
+    },
+    "D_o": {
+     "cell": "F24",
+     "value": 114.3,
+     "unit": "mm"
+    },
+    "z": {
+     "cell": "F28",
+     "value": 1,
+     "unit": "-"
+    },
+    "c0": {
+     "cell": "F30",
+     "value": 1.5,
+     "unit": "mm"
+    },
+    "c1_pct": {
+     "cell": "F31",
+     "value": 12.5,
+     "unit": "%"
+    },
+    "c2": {
+     "cell": "F32",
+     "value": 0,
+     "unit": "mm"
+    }
+   },
+   "expected": {
+    "p_MPa": {
+     "cell": "F8",
+     "value": 4,
+     "unit": "MPa"
+    },
+    "f": {
+     "cell": "F19",
+     "value": 208,
+     "unit": "MPa"
+    },
+    "e_thin": {
+     "cell": "F25",
+     "value": 1.0885714285714285,
+     "unit": "mm"
+    },
+    "e_thick": {
+     "cell": "F26",
+     "value": 1.0886711329492045,
+     "unit": "mm"
+    },
+    "ratio": {
+     "cell": "F27",
+     "value": 1.0194174757281553,
+     "unit": "-"
+    },
+    "e": {
+     "cell": "F35",
+     "value": 1.0885714285714285,
+     "unit": "mm"
+    },
+    "e_req": {
+     "cell": "F36",
+     "value": 2.958367346938775,
+     "unit": "mm"
+    }
+   }
+  }
+ ]
+}

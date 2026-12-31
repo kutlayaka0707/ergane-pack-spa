@@ -1,0 +1,272 @@
+{
+ "workbook": "Tank Vent - Ergane Base.xlsx",
+ "sheet": "Vent Calculation",
+ "note": "Values read from the workbook; recalculated by ../check_steps.py. cell null = typed inside a formula or decided by us, see the steps document.",
+ "cases": [
+  {
+   "id": "TK-01",
+   "inputs": {
+    "Q_out": {
+     "cell": "G10",
+     "value": 852,
+     "unit": "m³/h"
+    },
+    "Q_in": {
+     "cell": "G11",
+     "value": 480,
+     "unit": "m³/h"
+    },
+    "D": {
+     "cell": "G12",
+     "value": 16,
+     "unit": "m"
+    },
+    "H": {
+     "cell": "G13",
+     "value": 9.95,
+     "unit": "m"
+    },
+    "p_design_mbar": {
+     "cell": null,
+     "value": 20,
+     "unit": "mbar"
+    },
+    "latitude": {
+     "cell": "G50",
+     "value": "Between 42° and 58°",
+     "unit": "-"
+    },
+    "liquid": {
+     "cell": "G49",
+     "value": "Nonvolatile Liquid",
+     "unit": "-"
+    },
+    "l_in_mm": {
+     "cell": "G32",
+     "value": 0,
+     "unit": "mm"
+    },
+    "h": {
+     "cell": "G56",
+     "value": 4,
+     "unit": "W/(m²·K)"
+    },
+    "lambda_in": {
+     "cell": "G57",
+     "value": 0.126,
+     "unit": "W/(m·K)"
+    },
+    "thermal_in_annexA": {
+     "cell": "G128",
+     "value": 338,
+     "unit": "Nm³/h"
+    },
+    "thermal_out_annexA": {
+     "cell": "G137",
+     "value": 203,
+     "unit": "Nm³/h"
+    },
+    "F": {
+     "cell": "G143",
+     "value": 1,
+     "unit": "-"
+    },
+    "L": {
+     "cell": "G147",
+     "value": 330000,
+     "unit": "J/kg"
+    },
+    "T": {
+     "cell": "G148",
+     "value": 436.15,
+     "unit": "K"
+    },
+    "M": {
+     "cell": "G149",
+     "value": 158.6,
+     "unit": "kg/kmol"
+    },
+    "t_shell": {
+     "cell": [
+      "G33",
+      "G34",
+      "G35",
+      "G36",
+      "G37",
+      "G38",
+      "G39",
+      "G40"
+     ],
+     "value": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+     ],
+     "unit": "mm"
+    },
+    "rho_steel": {
+     "cell": "G31",
+     "value": 7850,
+     "unit": "kg/m³"
+    },
+    "theta": {
+     "cell": "G22",
+     "value": 6,
+     "unit": "degrees"
+    },
+    "F_y": {
+     "cell": "G86",
+     "value": 235,
+     "unit": "MPa"
+    },
+    "t_h": {
+     "cell": "G23",
+     "value": 6,
+     "unit": "mm"
+    },
+    "t_a": {
+     "cell": "G29",
+     "value": 10,
+     "unit": "mm"
+    },
+    "leg_v": {
+     "cell": "G27",
+     "value": 100,
+     "unit": "mm"
+    },
+    "leg_h": {
+     "cell": "G28",
+     "value": 100,
+     "unit": "mm"
+    }
+   },
+   "expected": {
+    "V": {
+     "cell": "G14",
+     "value": 2000.56620180598,
+     "unit": "m³"
+    },
+    "A_wet": {
+     "cell": "G20",
+     "value": 459.426509660971,
+     "unit": "m²"
+    },
+    "R_i": {
+     "cell": "G58",
+     "value": 1,
+     "unit": "-"
+    },
+    "C": {
+     "cell": "G123",
+     "value": 3,
+     "unit": "-"
+    },
+    "Y": {
+     "cell": "G132",
+     "value": 0.25,
+     "unit": "-"
+    },
+    "V_ip": {
+     "cell": "G124",
+     "value": 852,
+     "unit": "Nm³/h"
+    },
+    "V_IT": {
+     "cell": "G125",
+     "value": 613.660689808786,
+     "unit": "Nm³/h"
+    },
+    "V_I": {
+     "cell": "G126",
+     "value": 1465.66068980879,
+     "unit": "Nm³/h"
+    },
+    "V_op": {
+     "cell": "G133",
+     "value": 480,
+     "unit": "Nm³/h"
+    },
+    "V_OT": {
+     "cell": "G134",
+     "value": 233.871684290504,
+     "unit": "Nm³/h"
+    },
+    "V_O": {
+     "cell": "G135",
+     "value": 713.871684290504,
+     "unit": "Nm³/h"
+    },
+    "V_I_annexA": {
+     "cell": "G129",
+     "value": 1138.88,
+     "unit": "Nm³/h"
+    },
+    "V_O_annexA": {
+     "cell": "G138",
+     "value": 687.8,
+     "unit": "Nm³/h"
+    },
+    "Q_fire": {
+     "cell": "G146",
+     "value": 4129700,
+     "unit": "W"
+    },
+    "q_fire": {
+     "cell": "G150",
+     "value": 18814.2376495092,
+     "unit": "Nm³/h"
+    },
+    "t_avg": {
+     "cell": "G41",
+     "value": 8,
+     "unit": "mm"
+    },
+    "DLS": {
+     "cell": "G85",
+     "value": 308015.984924168,
+     "unit": "N"
+    },
+    "A_f": {
+     "cell": "G82",
+     "value": 1984.74770360755,
+     "unit": "mm²"
+    },
+    "w_h": {
+     "cell": "G93",
+     "value": 203.2940138045,
+     "unit": "mm"
+    },
+    "A_r": {
+     "cell": "G94",
+     "value": 1219.764082827,
+     "unit": "mm²"
+    },
+    "w_c": {
+     "cell": "G96",
+     "value": 131.45341380124,
+     "unit": "mm"
+    },
+    "A_s": {
+     "cell": "G98",
+     "value": 188.720482807439,
+     "unit": "mm²"
+    },
+    "A_c": {
+     "cell": "G106",
+     "value": 1900,
+     "unit": "mm²"
+    },
+    "A_d": {
+     "cell": "G88",
+     "value": 3308.48456563444,
+     "unit": "mm²"
+    }
+   }
+  }
+ ]
+}
