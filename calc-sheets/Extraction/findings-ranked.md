@@ -27,6 +27,9 @@ gate 3. Numbers refer to the "<sheet> - steps.md" documents; "note" is a review 
 Moved down after the second reading: **TV-2** (emergency vent 4.3 % short). The normal vents very probably cover it; it is
 now a missing check, group B.
 
+**On hold with the sponsor (31.12.2026), both stay open, do not ask again:** rank 1 (which vents were bought, are both always
+open) and rank 2 (was ASTM A335 P22 pipe ordered). The sponsor will check them later.
+
 ## B. Wrong or not shown, but on the safe side or without effect on the result
 
 TV-2, TV-4, TV-6, TV-8 · TRV-1 (area 12 % low, against a surplus of 167 times), TRV-2 (makes the need for a valve stronger),
