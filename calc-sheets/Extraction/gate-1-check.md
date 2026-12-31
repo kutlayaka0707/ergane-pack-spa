@@ -11,10 +11,10 @@ Draft, 31.12.2026. For the approving engineer. Each row is one look-up: open the
 - What is on hold with the sponsor (vents bought, pipe ordered) is not in this list.
 
 **Books needed:** API 2000 7th ed. (2014, reaffirmed 2020) · API 650 13th ed. (2020) · EN 13480-3:2024 · EN 10216-2, EN 10216-5,
-EN 10217-7 · ASME B31.3 (edition held) · ASME B36.10M, B36.19M, B16.5 · API 2350 5th ed. (2020) · API 521 7th ed. and API 520
+EN 10217-7 · ASTM A335, A333 · ASME B31.3 (edition held) · ASME B36.10M, B36.19M, B16.5 · API 2350 5th ed. (2020) · API 521 7th ed. and API 520
 Part I 10th ed. (2020) · API 526.
 
-**If there is only one hour:** TV-A1 to A5, EN-A1 to A3, TAL-A1 and B-A1.
+**If there is only one hour:** TV-A1 to A5, A10, A11, EN-A1 to A3, TAL-A1 and B-A1.
 
 ## 1. Tank Vent
 
@@ -23,12 +23,14 @@ Part I 10th ed. (2020) · API 526.
 | TV-A1 | API 2000, 3.4 and 3.6 | 20, 22 | vent capacities at 20 or 8.5 mbar for a tank with 2.5 mbar | At which pressure or vacuum must the capacity be taken? | vents too small (TV-1) | 12 | |
 | TV-A2 | API 2000, 3.3, Table 7 | 16 | 19 910 Nm³/h for hexane-like liquids from 260.5 m² up, nothing below | Value for 459 m²; the smallest area listed; from which area constant? | flow of 0 or too low (note 8) | 13 | |
 | TV-A3 | API 2000, 3.3, Table 7 and Eq. 16 | 16 | no pressure limit | Up to which design pressure does Table 7 hold, and what applies above? | too low above the limit (TV-3) | 7 | |
-| TV-A4 | API 2000, Table 3 | 13 | constant 4 129 700 W while design pressure ≤ 7 kPa | Is the limit 7 kPa or 1 psig (6.895 kPa)? | half the heat input between the two | 7 | |
+| TV-A4 | API 2000, Table 3 | 13 | constant 4 129 700 W while design pressure ≤ 7 kPa | Is the limit 7 kPa or 1 psig (6.895 kPa)? | between the two only about 63 % of the heat input for 459 m² (4.13 against 6.58 MW), less for a larger tank | 7 | |
 | TV-A5 | API 2000, Table 2 | 11 | C = 4, 3, 2.5 | Conditions for these values (vapour pressure, storage temperature) and the higher set | in-breathing too low for warm storage (note 10) | 5 | |
 | TV-A6 | API 2000, 3.3 | 7 on | filling flow doubled for "volatile" | Is the factor 2 there, and what makes a liquid volatile? | out-breathing too low | 4 | |
 | TV-A7 | API 2000, 3.3 | 7 on | wetted height up to 9.14 m of the shell | Measured from grade? Does the bottom of a raised tank count? | area too small (TV-10) | 10 | |
 | TV-A8 | API 2000, 3.3 | 7 on | normal vents not credited | May normal vents count in a fire? (1998 edition: yes, 4.3.3.2.4) | emergency vent 4.3 % short (TV-2) | 12 | |
 | TV-A9 | API 650, Annex F, Figure F.2 | F-3 | 0.3 and 0.6 root rules, 300 mm, leg limit 250·t/√F_y | Formulas; which plate is t_c; which leg has the limit | tank can look frangible when it is not (note 13); example: not frangible either way | – | |
+| TV-A10 | API 650, 5.10.2.6 a.5 | 5-92 on | frangible if joint area ≤ D_LS ÷ (2π·F_y·tan θ); D_LS = shell weight only | The test itself, and what counts in D_LS (shell, framing, not the roof plates?) | emergency vent wrongly left out (note 14) | 14 | |
+| TV-A11 | fluid data, not a standard | – | Jet A-1: L 330 000 J/kg, T 436.15 K, M 158.6 kg/kmol, no source | Values at relieving conditions, from the CRC handbook or the supplier | L too high gives too small an emergency vent (TV-11) | – | |
 | TV-B1 | API 2000, Table 1 | 10 | Y = 0.32, 0.25, 0.20 by latitude | Values and latitude limits | – | 5 | |
 | TV-B2 | API 2000, 3.3 | 7 on | exponents 0.9 and 0.7, volume in m³, result in Nm³/h | Equations and units; any limit of tank size | – | 5 | |
 | TV-B3 | API 2000, Table 3 | 13 | 63 150 · 224 200 (0.566) · 630 400 (0.338) · 43 200 (0.82); limits 18.6, 93, 260 m² | All constants, exponents and limits | – | 7 | |
@@ -48,7 +50,7 @@ factors, A.1 and A.3 as the sheet says. The even numbers are the US-unit version
 
 | No. | Standard, clause | Page | The sheet uses | Question | If different | Spec | Answer |
 |---|---|---|---|---|---|---|---|
-| EN-A1 | EN 10216-2, strength at room temperature | – | A333 Gr 6 name with 355/500 MPa; A335 P22 with 280/480; P22 Equivalent (11CrMo9-10) 355/540; P11 290/440; P91 450/630; P5 (+NT1, +NT2), P9 (+NT), P1, P12 | Which EN steel has these values? Then remove the ASTM names | wall too thin if ASTM pipe is bought (EN-9) | – | |
+| EN-A1 | EN 10216-2 **and** ASTM A335, A333, minimum strengths at room temperature | – | A333 Gr 6 name with 355/500 MPa; A335 P22 with 280/480; P22 Equivalent (11CrMo9-10) 355/540; P11 290/440; P91 450/630; P5 (+NT1, +NT2), P9 (+NT), P1, P12 | Which EN steel has these values, and what are the ASTM minimums? Public pages disagree on P5 (205/415 or 275/485 MPa). Then remove the ASTM names | wall too thin if ASTM pipe is bought (EN-9) | – | |
 | EN-A2 | EN 13480-3, 4.4 with EN 10216-2 tolerances | 24 | 12.5 % always | Is it 12.5 % or 0.4 mm, whichever is larger, up to 219.1 mm? | walls below 3.2 mm too thin (EN-6) | 5 | |
 | EN-A3 | EN 13480-3, 5.3 | 28 | no creep value up to 400 °C | From which temperature must creep be checked, per steel? | f too high near 400 °C (EN-8) | 7 | |
 | EN-A4 | EN 13480-3, 6.1 | 29 | ratio 1.7 with the calculated wall | Calculated or ordered wall? | thin formula used too long (also ENG-S-006) | 4 | |
