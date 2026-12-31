@@ -61,7 +61,7 @@ validity check (review note 7) changes nothing in the example.
 
 | # | Kind | Finding | Proposal for the module |
 |---|---|---|---|
-| B-1 | Error | **Schedule table: five wrong cells.** NPS 26, 28, 30 and 32 Sch 10 show 6.35 mm; public tables give 7.92. NPS 2½ Sch 160 shows 9.35; it is 9.53. Also doubtful: NPS 18 Sch 80 shows 23.88 (public 23.83) and NPS 18 Sch 10S 7.78 (probably 4.78, a typing error: CONFIRM). None is used by the 32 rows | Load the dimension table from the licensed B36.10M and B36.19M, not from the sheet |
+| B-1 | Error | **Schedule table: 15 doubtful cells** (against a public chart and the EN workbook). Six: NPS 26, 28, 30, 32, 34 and 36 Sch 10 show 6.35 mm, the chart gives 7.92. One: NPS 2½ Sch 160 shows 9.35, chart 9.53. Two on the unsafe side: NPS 18 Sch 80 shows 23.88, chart 23.83; NPS 18 Sch 10S shows 7.78, the EN workbook holds 4.78 for this size (Pipe_Geometry, DN 450, column "10", which holds the 10S values). Six: XXS for NPS 14 to 24 repeats Sch 160, but the chart has no XXS above NPS 12. None is used by the 32 rows | Load the dimension table from the licensed B36.10M and B36.19M, not from the sheet |
 | B-2 | Error | The design temperature drives nothing: S stays 115 or 138 MPa when the temperature is changed to 400 °C | S from the company table by material and temperature |
 | B-3 | Check | **No margin on the flange.** The design pressure is 14 bar. A maker's table (Velan, read by the second reader) gives class 150 F316L 15.5 bar at 50 °C and 13.4 at 100 °C, so about 14.0 at 85 °C. The pipe wall is fine; the flange is the limit | Show the flange rating beside the pressure; CONFIRM: ASME B16.5 Table 2-2.3 |
 | B-4 | Check | Rows 20 to 24 (small carbon pipe, ½ to 2 in) take c = 1.5 mm. If any of them is threaded, the thread depth must be added: for ½ in that is more than 1 mm (review note 8 states the rule, not the rows) | End type as an input |
@@ -109,6 +109,6 @@ The full look-up list is `gate-1-check.md`, section 4.
 
 1. ASME B31.3 edition held; Eq. (3a) and (3b), their limits, and whether 3a alone is enough.
 2. Tables A-1M, A-1B and 304.1.1 for the two materials at 85 °C.
-3. ASME B36.10M and B36.19M: the seven cells of B-1.
+3. ASME B36.10M and B36.19M: the 15 cells of B-1.
 4. ASME B16.5 Table 2-2.3 at 85 °C (B-3).
 5. ASTM A999, A530: 12.5 % for the sizes used.

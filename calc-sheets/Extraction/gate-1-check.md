@@ -94,7 +94,7 @@ Pages are those of the 2022 edition; in the 2024 edition they can move.
 | B-B4 | B31.3, 302.3.5, Table 302.3.5 | 20 | W = 1 | Below which temperature is W = 1? Seamless? | – | 6 | |
 | B-B5 | B31.3, Table A-1B | 362 | E = 1 for seamless | Value | – | 7 | |
 | B-B6 | ASTM A106/A530, A312/A999 | – | 12.5 % | Minus tolerance for the sizes used | – | – | |
-| B-B7 | B36.10M | – | Sch 10 for NPS 26 to 32: 6.35; NPS 2½ Sch 160: 9.35 mm | Values (expected 7.92 and 9.53) | shown thinner than real | – | |
+| B-B7 | B36.10M | – | Sch 10 for NPS 26 to 36: 6.35; NPS 2½ Sch 160: 9.35; XXS for NPS 14 to 24 as Sch 160 | Values (expected 7.92 and 9.53); is there an XXS above NPS 12? | shown thinner than real; XXS without basis | – | |
 
 ## 5. TRV Sizing
 

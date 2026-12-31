@@ -1,7 +1,7 @@
 # Findings of the five sheets, ranked
 
 Ranked on 31.12.2026. A second reader (Release & Quality) recalculated the main figures and read the findings of all five
-sheets the same day; part 1 of that reading is built in here. No licensed standard was opened. Numbers refer to the "<sheet> - steps.md" documents; "note" is a review note already in the workbook.
+sheets the same day; their corrections are built in here. No licensed standard was opened. Numbers refer to the "<sheet> - steps.md" documents; "note" is a review note already in the workbook.
 
 ## A. Possibly unsafe: the sheet can give too small a vent, too thin a wall or too high a level
 
@@ -17,7 +17,7 @@ sheets the same day; part 1 of that reading is built in here. No licensed standa
 | 8 | ASME B31.3 B-2 | allowable stress does not follow the temperature | No, right at 85 °C |
 | 9 | EN 13480 EN-6 | absolute tolerance of 0.4 mm missing below 3.2 mm; acts in every thin-wall result | No, 3.2 mm stays right |
 | 10 | EN 13480 EN-8 | no creep limit near 400 °C | No |
-| 11 | EN 13480 EN-4 | "Std" and "XS" columns show thicker walls than the real ones from DN 250 or 300 up | No, used by no wall calculation |
+| 11 | EN 13480 EN-4 | "Std", "XS" and "10s" columns show thicker walls than the real ones: XS from DN 250, Std from DN 300, 10s for DN 350 to 550 | No, used by no wall calculation |
 | 12 | ASME B31.3 B-1 | NPS 18 Sch 10S and Sch 80 shown too thick | No, not used |
 | 13 | ASME B31.3 B-3 | class 150 rating of 316L at 85 °C against 14 bar design | **Yes, no margin**: about 14.0 bar, between 15.5 at 50 °C and 13.4 at 100 °C in a maker's table (Velan, read by the second reader). CONFIRM in ASME B16.5 |
 | 14 | Tank Alarm TAL-6, TAL-7 | flow may not be the largest possible; other overfill points not asked | Not known |
@@ -31,8 +31,8 @@ open) and rank 2 (was ASTM A335 P22 pipe ordered). The sponsor will check them l
 
 ## B. Wrong or not shown, but on the safe side or without effect on the result
 
-TV-2, TV-4, TV-6, TV-8 · TRV-1 (area 12 % low, against a surplus of 167 times), TRV-2 (makes the need for a valve stronger),
-heat over the whole pipe surface, factor 1.3 · B-1 for the Sch 10 and Sch 160 cells (shown thinner than real), B31.3 note 6 ·
+TV-2, TV-4, TV-6, TV-8 · TRV-1 (area 11 % low, the true need is 12.5 % higher, against a surplus of 167 times), TRV-2 (makes the need for a valve stronger),
+heat over the whole pipe surface, factor 1.3 · B-1 for the Sch 10 and Sch 160 cells (shown thinner than real) and the XXS cells without basis, B31.3 note 6 ·
 EN-1 (wrong grade's data, not used today), EN-2 and EN-3 (visible error), EN-5, EN-7 · TV-5 (equal legs in the example; with
 unequal legs it can go either way).
 
