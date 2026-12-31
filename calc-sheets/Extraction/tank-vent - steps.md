@@ -176,6 +176,8 @@ case where the vent is too small and must be reported.
 
 ## 8. CONFIRM list for gate 1
 
+The full look-up list with pages is `gate-1-check.md`, section 1.
+
 1. API 2000 7th ed.: every clause, equation and table number above; Tables 1, 2 and 3 values.
 2. API 2000 Annex A: factors by flash-point class and the table for 2000 m³; when Annex A may be used at all.
 3. API 2000: design-pressure limit of the hexane tables and of Eq. 16 (TV-3).

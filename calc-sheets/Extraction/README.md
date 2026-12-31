@@ -14,6 +14,7 @@ Added by the Engineering team in ENG-T-014 (31.12.2026, draft, no licensed stand
 - `<sheet> - steps.md`: inputs, every formula in words with its paragraph and confirmation mark, the example worked by hand,
   new findings, differences to the public spec, numbers that must become inputs, references and the CONFIRM list,
 - `cases/<sheet>.json`: the sheet's example as a verification case for the module test (36 cases in all),
+- `gate-1-check.md`: per sheet, what to look up in which licensed standard, possibly unsafe points first,
 - `check_steps.py`: recalculates every case from the inputs and compares it with the workbook. Run
   `python check_steps.py`; the last line must read ALL AGREE. Needs openpyxl, only reads the workbooks.
 

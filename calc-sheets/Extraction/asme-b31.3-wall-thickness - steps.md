@@ -105,6 +105,8 @@ tolerance, one row refused by each limit.
 
 ## 8. CONFIRM list for gate 1
 
+The full look-up list is `gate-1-check.md`, section 4.
+
 1. ASME B31.3 edition held; Eq. (3a) and (3b), their limits, and whether 3a alone is enough.
 2. Tables A-1M, A-1B and 304.1.1 for the two materials at 85 °C.
 3. ASME B36.10M and B36.19M: the seven cells of B-1.

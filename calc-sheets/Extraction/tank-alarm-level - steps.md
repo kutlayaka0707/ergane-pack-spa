@@ -98,6 +98,8 @@ the levels cross (high-high below the low level), which must be refused.
 
 ## 8. CONFIRM list for gate 1
 
+The full look-up list is `gate-1-check.md`, section 3.
+
 1. API 2350 5th ed.: level names, default times per category, smallest distance, number of alarms, and the figure that
    replaces "Fig. A-4".
 2. API RP 2003, current edition: velocity limits (TAL-4).

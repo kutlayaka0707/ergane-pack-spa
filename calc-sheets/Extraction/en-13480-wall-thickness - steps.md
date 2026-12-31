@@ -38,7 +38,7 @@ temperature (F17, F18), outside diameter (F24). F14 and F15 are read but not use
 | E7 | F25 | Thin wall: pressure × outside diameter ÷ (2 × f × z + pressure) | 6.1, Eq. 6.1-1 | S |
 | E8 | F26 | Thick wall: half the outside diameter × [1 − root of ((f·z − pressure) ÷ (f·z + pressure))] | 6.1, Eq. 6.1-3 | S |
 | E9 | F27, F35 | Ratio outside/inside diameter, with the wall of E7; above 1.7 take E8, else E7 | 6.1 | P (the limit 1.7) |
-| E10 | F36 | Thickness to order = (E9 + c₀ + c₂) ÷ (1 − c₁) | 4.3 | S |
+| E10 | F36 | Thickness to order = (E9 + c₀ + c₂) ÷ (1 − c₁) | 4.3; tolerances are 4.4 in the 2024 edition | P (titles only) |
 | E11 | F37 | Next wall of the EN 10220 row for this size that is at least E10 | EN 10220 | – |
 
 ## 3. Example worked by hand
@@ -101,7 +101,9 @@ a wall below 3.2 mm with the absolute tolerance.
 
 ## 8. CONFIRM list for gate 1
 
-1. EN 13480-3 edition held; clauses 4.3, 5.2.1, 5.2.2, 6.1 and the equation numbers.
+The full look-up list is `gate-1-check.md`, section 2.
+
+1. EN 13480-3 edition held; clauses 4.3, 4.4, 5.2.1, 5.2.2, 6.1 and the equation numbers.
 2. Lengthwise or transverse elongation (EN-7).
 3. EN 10216-2: minus tolerance by size (EN-6).
 4. EN 10217-7 and EN 10216-5: all values of the rows named in EN-1 and EN-2.

@@ -17,7 +17,7 @@ Clause marks: **S** = in the sheet only, CONFIRM. **P** = also seen in a public 
 |---|---|---|---|
 | Start and end temperature T₁, T₂ | G10, G11 | 46 °C, 63 °C | project design basis (maximum ambient, metal in the sun) |
 | Cubic expansion of the liquid α_v | G12 | 0.0012 1/°C | "ASTM D1655": does not give it (review note 8) |
-| Linear expansion of the wall α_l | G13 | 1.21 × 10⁻⁵ 1/°C | ASME B31.3 Table C-2 |
+| Linear expansion of the wall α_l | G13 | 1.21 × 10⁻⁵ 1/°C | ASME B31.3 Table C-2 (no such table in the 2022 contents: C-1, C-1M) |
 | Isothermal compressibility χ | G14 | 1.45 × 10⁻⁶ 1/kPa | "ASTM D1655" (see TRV-2) |
 | Elastic modulus E, Poisson's ratio μ | G16, G17 | 207 × 10⁶ kPa, 0.3 | ASME B31.3 Table C-6; none |
 | Leakage rate and time through the block valve | G18, G19 | 0, 0 | – |
@@ -117,6 +117,8 @@ both reproduced; one small pipe (NPS ¾); one case with back pressure; one with 
 | TRV-1 | ASME B36.10M | dimension table | schedule table in the B31.3 sheet (NPS 4 = 114.3 mm) |
 
 ## 8. CONFIRM list for gate 1
+
+The full look-up list is `gate-1-check.md`, section 5.
 
 1. Editions of API 521, 520 Part I and 526 behind the sheet's clause numbers.
 2. API 521: the pressure-rise equation and its number (T3), the relief flow equation and its number (T8).
