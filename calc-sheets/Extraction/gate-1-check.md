@@ -28,6 +28,7 @@ Part I 10th ed. (2020) · API 526.
 | TV-A6 | API 2000, 3.3 | 7 on | filling flow doubled for "volatile" | Is the factor 2 there, and what makes a liquid volatile? | out-breathing too low | 4 | |
 | TV-A7 | API 2000, 3.3 | 7 on | wetted height up to 9.14 m of the shell | Measured from grade? Does the bottom of a raised tank count? | area too small (TV-10) | 10 | |
 | TV-A8 | API 2000, 3.3 | 7 on | normal vents not credited | May normal vents count in a fire? (1998 edition: yes, 4.3.3.2.4) | emergency vent 4.3 % short (TV-2) | 12 | |
+| TV-A9 | API 650, Annex F, Figure F.2 | F-3 | 0.3 and 0.6 root rules, 300 mm, leg limit 250·t/√F_y | Formulas; which plate is t_c; which leg has the limit | tank can look frangible when it is not (note 13); example: not frangible either way | – | |
 | TV-B1 | API 2000, Table 1 | 10 | Y = 0.32, 0.25, 0.20 by latitude | Values and latitude limits | – | 5 | |
 | TV-B2 | API 2000, 3.3 | 7 on | exponents 0.9 and 0.7, volume in m³, result in Nm³/h | Equations and units; any limit of tank size | – | 5 | |
 | TV-B3 | API 2000, Table 3 | 13 | 63 150 · 224 200 (0.566) · 630 400 (0.338) · 43 200 (0.82); limits 18.6, 93, 260 m² | All constants, exponents and limits | – | 7 | |
@@ -36,8 +37,7 @@ Part I 10th ed. (2020) · API 526.
 | TV-B6 | API 2000, 3.3 | 7 on | insulation: 1/(1 + h·l/λ), h = 4 W/(m²·K) | Formula and coefficient | – | 9 | |
 | TV-B7 | API 2000, Annex A, Tables A.1, A.3 | 40, 41 | 0.94, 1.01; 338 and 203 for 2000 m³ | Factors by flash point; both values | shown only, not decisive | 6 | |
 | TV-B8 | API 650, 5.10.2.6 | 5-92 on | diameter above 15.25 m; ring details a to d | 15 or 15.25 m? Details a to d or a to e? | frangible or not | 14 | |
-| TV-B9 | API 650, Annex F, Figure F.2 | F-3 | 0.3 and 0.6 root rules, 300 mm, leg limit 250·t/√F_y | Formulas; which plate is t_c; which leg has the limit | A_d changes (example: not frangible either way) | – | |
-| TV-B10 | API 650, 5.2 | 5-9 | design vacuum 2.5 mbar | Is 0.25 kPa the standard value without special design? | – | – | |
+| TV-B9 | API 650, 5.2 | 5-9 | design vacuum 2.5 mbar | Is 0.25 kPa the standard value without special design? | – | – | |
 | TV-C1 | API 2000, 3.3 | 7 on | Eq. 1, 5, 7, 9, 14, 16; 3.3.2.x and 3.3.3.x | Clause and equation numbers | reference list only | 13 | |
 
 Already settled by the publisher's table of contents (7th ed., 2014): Table 1 is Y, Table 2 is C, Table 3 the heat input in SI,
@@ -48,7 +48,7 @@ factors, A.1 and A.3 as the sheet says. The even numbers are the US-unit version
 
 | No. | Standard, clause | Page | The sheet uses | Question | If different | Spec | Answer |
 |---|---|---|---|---|---|---|---|
-| EN-A1 | EN 10216-2, strength at room temperature | – | A333 Gr 6 name with 355/500 MPa; A335 P22 with 280/480; P22 Equivalent (11CrMo9-10) 355/540; P11 290/440; P91 450/630 | Which EN steel has these values? Then remove the ASTM names | wall too thin if ASTM pipe is bought (EN-9) | – | |
+| EN-A1 | EN 10216-2, strength at room temperature | – | A333 Gr 6 name with 355/500 MPa; A335 P22 with 280/480; P22 Equivalent (11CrMo9-10) 355/540; P11 290/440; P91 450/630; P5 (+NT1, +NT2), P9 (+NT), P1, P12 | Which EN steel has these values? Then remove the ASTM names | wall too thin if ASTM pipe is bought (EN-9) | – | |
 | EN-A2 | EN 13480-3, 4.4 with EN 10216-2 tolerances | 24 | 12.5 % always | Is it 12.5 % or 0.4 mm, whichever is larger, up to 219.1 mm? | walls below 3.2 mm too thin (EN-6) | 5 | |
 | EN-A3 | EN 13480-3, 5.3 | 28 | no creep value up to 400 °C | From which temperature must creep be checked, per steel? | f too high near 400 °C (EN-8) | 7 | |
 | EN-A4 | EN 13480-3, 6.1 | 29 | ratio 1.7 with the calculated wall | Calculated or ordered wall? | thin formula used too long (also ENG-S-006) | 4 | |
@@ -86,7 +86,7 @@ Pages are those of the 2022 edition; in the 2024 edition they can move.
 |---|---|---|---|---|---|---|---|
 | B-A1 | B31.3 Table A-1M | 250 on | 316L 115 MPa, A106 Gr.B 138 MPa at 85 °C | Values at 85 °C, and up to which temperature they stay | wall too thin at higher temperature (B-2) | 8 | |
 | B-A2 | B36.19M and B36.10M | – | NPS 18: Sch 10S 7.78, Sch 80 23.88 mm | Values (expected 4.78 and 23.83) | wall shown too thick (B-1) | – | |
-| B-A3 | B16.5, Table 2-2.3 | – | 14 bar for 316L at 85 °C | Class 150 rating at 85 °C | flange is the limit (B-3) | – | |
+| B-A3 | B16.5, Table 2-2.3 | – | 14 bar for 316L at 85 °C | Class 150 rating at 85 °C (a maker's table: about 14.0) | flange is the limit (B-3) | – | |
 | B-A4 | B31.3, 304.1.1 | 22 | c = 1.5 mm for small carbon pipe | Must the thread depth be in c? | threaded pipe too thin (B-4) | 4 | |
 | B-B1 | B31.3, 304.1.2 | 22 on | Eq. (3a), (3b), the larger | Both formulas; is 3a alone enough? | none in the example | 2 | |
 | B-B2 | B31.3, 304.1.2 | 22 on | no limit check | Limits t < D/6 and P/(S·E) ≤ 0.385 | – | 3 | |
